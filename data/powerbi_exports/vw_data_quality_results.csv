@@ -1,0 +1,14 @@
+﻿check_name,severity,issue_count,check_status
+component_supplier_share_not_100_percent,ERROR,0,PASS
+duplicate_supplier_names,ERROR,0,PASS
+intentional_flagged_duplicate_invoices,INFO,28,EXPECTED
+invalid_contract_dates,ERROR,0,PASS
+invalid_po_dates,ERROR,0,PASS
+invalid_po_quantities,ERROR,0,PASS
+missing_supplier_locations,ERROR,0,PASS
+orphaned_invoices,ERROR,0,PASS
+orphaned_modeled_supplier_component,ERROR,0,PASS
+orphaned_po_lines,ERROR,0,PASS
+orphaned_supplier_locations,ERROR,0,PASS
+public_modeled_field_contamination,ERROR,0,PASS
+unflagged_duplicate_invoices,ERROR,0,PASS

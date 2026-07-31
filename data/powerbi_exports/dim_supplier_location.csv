@@ -1,0 +1,762 @@
+﻿supplier_location_id,supplier_id,country_id,state_province_region,source_country_label,manufacturing_region,source_page,source_type
+1,1,4,Guangdong,China mainland,East Asia,2,public_apple
+2,1,4,Jiangsu,China mainland,East Asia,2,public_apple
+3,1,4,Shanghai,China mainland,East Asia,2,public_apple
+4,1,14,Yamagata,Japan,East Asia,2,public_apple
+5,1,22,Singapore,Singapore,Southeast Asia,2,public_apple
+6,1,23,Gyeonggi-Do,South Korea,East Asia,2,public_apple
+7,1,23,Jeollanam-Do,South Korea,East Asia,2,public_apple
+8,1,27,Alabama,United States,North America,2,public_apple
+9,1,27,Indiana,United States,North America,2,public_apple
+10,1,27,Iowa,United States,North America,2,public_apple
+11,1,27,Minnesota,United States,North America,2,public_apple
+12,1,27,South Carolina,United States,North America,2,public_apple
+13,1,27,Wisconsin,United States,North America,2,public_apple
+14,2,4,Guangdong,China mainland,East Asia,2,public_apple
+15,2,4,Jiangsu,China mainland,East Asia,2,public_apple
+16,2,28,Vinh Phuc,Vietnam,Southeast Asia,2,public_apple
+17,3,4,Jiangsu,China mainland,East Asia,2,public_apple
+18,3,4,Shanghai,China mainland,East Asia,2,public_apple
+19,3,14,Yamagata,Japan,East Asia,2,public_apple
+20,3,24,Taiwan,Taiwan,East Asia,2,public_apple
+21,3,28,Hai Phong,Vietnam,Southeast Asia,2,public_apple
+22,4,2,Antwerp,Belgium,Europe,2,public_apple
+23,4,4,Guangdong,China mainland,East Asia,2,public_apple
+24,4,14,Chiba,Japan,East Asia,2,public_apple
+25,4,14,Fukushima,Japan,East Asia,2,public_apple
+26,4,14,Hyogo,Japan,East Asia,2,public_apple
+27,4,25,Lamphun,Thailand,Southeast Asia,2,public_apple
+28,5,4,Guangdong,China mainland,East Asia,2,public_apple
+29,5,4,Jiangsu,China mainland,East Asia,2,public_apple
+30,5,4,Shanghai,China mainland,East Asia,2,public_apple
+31,6,4,Chongqing,China mainland,East Asia,2,public_apple
+32,6,4,Shanghai,China mainland,East Asia,2,public_apple
+33,6,27,Oregon,United States,North America,2,public_apple
+34,7,4,Jiangsu,China mainland,East Asia,3,public_apple
+35,7,4,Zhejiang,China mainland,East Asia,3,public_apple
+36,7,14,Fukushima,Japan,East Asia,3,public_apple
+37,7,14,Miyagi,Japan,East Asia,3,public_apple
+38,7,14,Niigata,Japan,East Asia,3,public_apple
+39,7,15,Negeri Sembilan,Malaysia,Southeast Asia,3,public_apple
+40,7,24,Taiwan,Taiwan,East Asia,3,public_apple
+41,8,4,Shanghai,China mainland,East Asia,3,public_apple
+42,8,20,Laguna,Philippines,Southeast Asia,3,public_apple
+43,8,20,Metro Manila,Philippines,Southeast Asia,3,public_apple
+44,8,23,Gwangju,South Korea,East Asia,3,public_apple
+45,8,23,Incheon,South Korea,East Asia,3,public_apple
+46,8,24,Taiwan,Taiwan,East Asia,3,public_apple
+47,9,4,Jiangsu,China mainland,East Asia,3,public_apple
+48,9,4,Shanghai,China mainland,East Asia,3,public_apple
+49,9,4,Zhejiang,China mainland,East Asia,3,public_apple
+50,9,25,Ayutthaya,Thailand,Southeast Asia,3,public_apple
+51,10,1,Styria,Austria,Europe,3,public_apple
+52,10,4,Shanghai,China mainland,East Asia,3,public_apple
+53,10,15,Penang,Malaysia,Southeast Asia,3,public_apple
+54,10,20,Laguna,Philippines,Southeast Asia,3,public_apple
+55,10,22,Singapore,Singapore,Southeast Asia,3,public_apple
+56,10,23,Gwangju,South Korea,East Asia,3,public_apple
+57,10,24,Taiwan,Taiwan,East Asia,3,public_apple
+58,11,4,Jiangsu,China mainland,East Asia,4,public_apple
+59,11,14,Mie,Japan,East Asia,4,public_apple
+60,11,14,Yamagata,Japan,East Asia,4,public_apple
+61,11,20,Batangas,Philippines,Southeast Asia,4,public_apple
+62,11,20,Cavite,Philippines,Southeast Asia,4,public_apple
+63,11,22,Singapore,Singapore,Southeast Asia,4,public_apple
+64,11,24,Taiwan,Taiwan,East Asia,4,public_apple
+65,11,25,Bangkok,Thailand,Southeast Asia,4,public_apple
+66,11,25,Chachoengsao,Thailand,Southeast Asia,4,public_apple
+67,11,27,Oregon,United States,North America,4,public_apple
+68,11,27,Texas,United States,North America,4,public_apple
+69,11,27,Washington,United States,North America,4,public_apple
+70,12,4,Chongqing,China mainland,East Asia,4,public_apple
+71,12,4,Shanghai,China mainland,East Asia,4,public_apple
+72,13,4,Shaanxi,China mainland,East Asia,4,public_apple
+73,14,4,Inner Mongolia Autonomous Region (IMAR),China mainland,East Asia,4,public_apple
+74,14,28,Phu Tho,Vietnam,Southeast Asia,4,public_apple
+75,15,4,Guangdong,China mainland,East Asia,4,public_apple
+76,15,4,Zhejiang,China mainland,East Asia,4,public_apple
+77,16,4,Guangdong,China mainland,East Asia,4,public_apple
+78,17,4,Guangdong,China mainland,East Asia,4,public_apple
+79,17,28,Bac Ninh,Vietnam,Southeast Asia,4,public_apple
+80,17,28,Hai Duong,Vietnam,Southeast Asia,4,public_apple
+81,18,4,Anhui,China mainland,East Asia,4,public_apple
+82,18,4,Chongqing,China mainland,East Asia,4,public_apple
+83,18,4,Sichuan,China mainland,East Asia,4,public_apple
+84,19,4,Guangdong,China mainland,East Asia,4,public_apple
+85,19,4,Jiangsu,China mainland,East Asia,4,public_apple
+86,20,4,Jiangsu,China mainland,East Asia,5,public_apple
+87,20,4,Shanghai,China mainland,East Asia,5,public_apple
+88,20,7,Centre-Val De Loire,France,Europe,5,public_apple
+89,20,12,Israel,Israel,West Asia,5,public_apple
+90,20,15,Penang,Malaysia,Southeast Asia,5,public_apple
+91,20,15,Pulau Pinang,Malaysia,Southeast Asia,5,public_apple
+92,20,22,Singapore,Singapore,Southeast Asia,5,public_apple
+93,20,23,Gwangju,South Korea,East Asia,5,public_apple
+94,20,23,Gyeonggi-Do,South Korea,East Asia,5,public_apple
+95,20,23,Gyeongsangbuk-Do,South Korea,East Asia,5,public_apple
+96,20,24,Taiwan,Taiwan,East Asia,5,public_apple
+97,20,27,California,United States,North America,5,public_apple
+98,20,27,Colorado,United States,North America,5,public_apple
+99,20,27,New York,United States,North America,5,public_apple
+100,20,27,Washington,United States,North America,5,public_apple
+101,21,23,Gyeonggi-Do,South Korea,East Asia,5,public_apple
+102,22,4,Guangdong,China mainland,East Asia,5,public_apple
+103,22,4,Shanghai,China mainland,East Asia,5,public_apple
+104,22,28,Phu Tho,Vietnam,Southeast Asia,5,public_apple
+105,23,4,Jiangsu,China mainland,East Asia,5,public_apple
+106,23,24,Taiwan,Taiwan,East Asia,5,public_apple
+107,24,4,Jiangsu,China mainland,East Asia,5,public_apple
+108,24,24,Taiwan,Taiwan,East Asia,5,public_apple
+109,25,4,Guangdong,China mainland,East Asia,5,public_apple
+110,25,4,Jiangsu,China mainland,East Asia,5,public_apple
+111,26,4,Anhui,China mainland,East Asia,5,public_apple
+112,26,4,Guangdong,China mainland,East Asia,5,public_apple
+113,26,4,Jiangsu,China mainland,East Asia,5,public_apple
+114,26,9,Andhra Pradesh,India,South Asia,5,public_apple
+115,26,28,Ho Chi Minh,Vietnam,Southeast Asia,5,public_apple
+116,27,4,Sichuan,China mainland,East Asia,5,public_apple
+117,28,4,Guangdong,China mainland,East Asia,5,public_apple
+118,29,24,Taiwan,Taiwan,East Asia,6,public_apple
+119,30,4,Guangdong,China mainland,East Asia,6,public_apple
+120,30,4,Hubei,China mainland,East Asia,6,public_apple
+121,31,27,California,United States,North America,6,public_apple
+122,31,27,Illinois,United States,North America,6,public_apple
+123,31,27,New Jersey,United States,North America,6,public_apple
+124,31,27,Pennsylvania,United States,North America,6,public_apple
+125,31,27,Texas,United States,North America,6,public_apple
+126,32,4,Chongqing,China mainland,East Asia,6,public_apple
+127,32,4,Jiangsu,China mainland,East Asia,6,public_apple
+128,32,25,Phetchaburi,Thailand,Southeast Asia,6,public_apple
+129,32,28,Vinh Phuc,Vietnam,Southeast Asia,6,public_apple
+130,33,4,Chongqing,China mainland,East Asia,6,public_apple
+131,33,4,Guangdong,China mainland,East Asia,6,public_apple
+132,33,4,Jiangsu,China mainland,East Asia,6,public_apple
+133,33,24,Taiwan,Taiwan,East Asia,6,public_apple
+134,34,4,Fujian,China mainland,East Asia,6,public_apple
+135,34,4,Zhejiang,China mainland,East Asia,6,public_apple
+136,34,23,Chungcheongnam-Do,South Korea,East Asia,6,public_apple
+137,34,24,Taiwan,Taiwan,East Asia,6,public_apple
+138,34,27,Kentucky,United States,North America,6,public_apple
+139,35,4,Guangdong,China mainland,East Asia,6,public_apple
+140,35,25,Chon Buri,Thailand,Southeast Asia,6,public_apple
+141,35,27,Maine,United States,North America,6,public_apple
+142,36,4,Guangdong,China mainland,East Asia,6,public_apple
+143,37,4,Zhejiang,China mainland,East Asia,6,public_apple
+144,38,4,Guangdong,China mainland,East Asia,6,public_apple
+145,38,4,Henan,China mainland,East Asia,6,public_apple
+146,38,4,Jiangsu,China mainland,East Asia,6,public_apple
+147,38,28,Bac Ninh,Vietnam,Southeast Asia,6,public_apple
+148,39,4,Anhui,China mainland,East Asia,7,public_apple
+149,39,4,Hunan,China mainland,East Asia,7,public_apple
+150,39,4,Jiangsu,China mainland,East Asia,7,public_apple
+151,39,24,Taiwan,Taiwan,East Asia,7,public_apple
+152,39,25,Chachoengsao,Thailand,Southeast Asia,7,public_apple
+153,40,23,Gyeongsangbuk-Do,South Korea,East Asia,7,public_apple
+154,41,14,Tochigi,Japan,East Asia,7,public_apple
+155,42,4,Anhui,China mainland,East Asia,7,public_apple
+156,42,4,Jiangsu,China mainland,East Asia,7,public_apple
+157,42,4,Jilin,China mainland,East Asia,7,public_apple
+158,42,4,Shanghai,China mainland,East Asia,7,public_apple
+159,42,4,Sichuan,China mainland,East Asia,7,public_apple
+160,42,8,Thuringia,Germany,Europe,7,public_apple
+161,42,14,Okayama,Japan,East Asia,7,public_apple
+162,42,22,Singapore,Singapore,Southeast Asia,7,public_apple
+163,42,23,Chungcheongbuk-Do,South Korea,East Asia,7,public_apple
+164,42,23,Gyeonggi-Do,South Korea,East Asia,7,public_apple
+165,42,23,Gyeongsangbuk-Do,South Korea,East Asia,7,public_apple
+166,42,23,Seoul,South Korea,East Asia,7,public_apple
+167,42,24,Taiwan,Taiwan,East Asia,7,public_apple
+168,42,26,England,United Kingdom,Europe,7,public_apple
+169,42,27,California,United States,North America,7,public_apple
+170,42,27,Missouri,United States,North America,7,public_apple
+171,43,4,Jiangsu,China mainland,East Asia,7,public_apple
+172,44,4,Guangdong,China mainland,East Asia,7,public_apple
+173,44,9,Tamil Nadu,India,South Asia,7,public_apple
+174,44,27,Texas,United States,North America,7,public_apple
+175,45,4,Jiangsu,China mainland,East Asia,7,public_apple
+176,45,24,Taiwan,Taiwan,East Asia,7,public_apple
+177,46,4,Sichuan,China mainland,East Asia,7,public_apple
+178,47,4,Shanghai,China mainland,East Asia,8,public_apple
+179,47,14,Niigata,Japan,East Asia,8,public_apple
+180,47,14,Tochigi,Japan,East Asia,8,public_apple
+181,47,25,Bangkok,Thailand,Southeast Asia,8,public_apple
+182,47,25,Lamphun,Thailand,Southeast Asia,8,public_apple
+183,47,25,Pathum Thani,Thailand,Southeast Asia,8,public_apple
+184,47,25,Prachin Buri,Thailand,Southeast Asia,8,public_apple
+185,48,4,Guangdong,China mainland,East Asia,8,public_apple
+186,48,4,Sichuan,China mainland,East Asia,8,public_apple
+187,48,24,Taiwan,Taiwan,East Asia,8,public_apple
+188,49,4,Fujian,China mainland,East Asia,8,public_apple
+189,49,24,Taiwan,Taiwan,East Asia,8,public_apple
+190,50,4,Beijing,China mainland,East Asia,8,public_apple
+191,51,4,Shanghai,China mainland,East Asia,8,public_apple
+192,52,4,Guangdong,China mainland,East Asia,8,public_apple
+193,52,4,Shandong,China mainland,East Asia,8,public_apple
+194,52,28,Bac Ninh,Vietnam,Southeast Asia,8,public_apple
+195,53,4,Jiangsu,China mainland,East Asia,8,public_apple
+196,53,28,Ha Nam,Vietnam,Southeast Asia,8,public_apple
+197,54,4,Jiangsu,China mainland,East Asia,8,public_apple
+198,55,4,Guangdong,China mainland,East Asia,8,public_apple
+199,55,4,Shandong,China mainland,East Asia,8,public_apple
+200,55,4,Shanghai,China mainland,East Asia,8,public_apple
+201,55,23,Incheon,South Korea,East Asia,8,public_apple
+202,55,27,New Hampshire,United States,North America,8,public_apple
+203,55,27,Puerto Rico,United States,North America,8,public_apple
+204,56,4,Jiangsu,China mainland,East Asia,8,public_apple
+205,56,4,Shanghai,China mainland,East Asia,8,public_apple
+206,56,28,Bac Ninh,Vietnam,Southeast Asia,8,public_apple
+207,57,14,Aomori,Japan,East Asia,8,public_apple
+208,57,14,Iwate,Japan,East Asia,8,public_apple
+209,57,14,Miyagi,Japan,East Asia,8,public_apple
+210,57,14,Toyama,Japan,East Asia,8,public_apple
+211,57,23,Gyeonggi-Do,South Korea,East Asia,8,public_apple
+212,58,4,Guangdong,China mainland,East Asia,9,public_apple
+213,58,4,Henan,China mainland,East Asia,9,public_apple
+214,58,4,Jiangsu,China mainland,East Asia,9,public_apple
+215,58,4,Jiangxi,China mainland,East Asia,9,public_apple
+216,58,4,Shanxi,China mainland,East Asia,9,public_apple
+217,58,4,Sichuan,China mainland,East Asia,9,public_apple
+218,58,4,Zhejiang,China mainland,East Asia,9,public_apple
+219,58,9,Tamil Nadu,India,South Asia,9,public_apple
+220,58,28,Bac Giang,Vietnam,Southeast Asia,9,public_apple
+221,59,4,Guangdong,China mainland,East Asia,9,public_apple
+222,59,27,California,United States,North America,9,public_apple
+223,60,4,Guangdong,China mainland,East Asia,9,public_apple
+224,60,28,Phu Tho,Vietnam,Southeast Asia,9,public_apple
+225,61,1,Carinthia,Austria,Europe,9,public_apple
+226,61,4,Biejing,China mainland,East Asia,9,public_apple
+227,61,4,Jiangsu,China mainland,East Asia,9,public_apple
+228,61,4,Shaanxi,China mainland,East Asia,9,public_apple
+229,61,4,Shandong,China mainland,East Asia,9,public_apple
+230,61,4,Shanghai,China mainland,East Asia,9,public_apple
+231,61,8,Bavaria,Germany,Europe,9,public_apple
+232,61,8,Saxony,Germany,Europe,9,public_apple
+233,61,12,Israel,Israel,West Asia,9,public_apple
+234,61,15,Kedah,Malaysia,Southeast Asia,9,public_apple
+235,61,15,Malacca (Melaka),Malaysia,Southeast Asia,9,public_apple
+236,61,15,Perak,Malaysia,Southeast Asia,9,public_apple
+237,61,20,Cavite,Philippines,Southeast Asia,9,public_apple
+238,61,20,Laguna,Philippines,Southeast Asia,9,public_apple
+239,61,22,Singapore,Singapore,Southeast Asia,9,public_apple
+240,61,23,Gyeonggi-Do,South Korea,East Asia,9,public_apple
+241,61,24,Taiwan,Taiwan,East Asia,9,public_apple
+242,61,25,Bangkok,Thailand,Southeast Asia,9,public_apple
+243,61,25,Nonthaburi,Thailand,Southeast Asia,9,public_apple
+244,61,26,England,United Kingdom,Europe,9,public_apple
+245,61,27,Minnesota,United States,North America,9,public_apple
+246,61,27,Texas,United States,North America,9,public_apple
+247,62,4,Chengdu,China mainland,East Asia,10,public_apple
+248,62,11,Leinster,Ireland,Europe,10,public_apple
+249,62,11,Lexilip,Ireland,Europe,10,public_apple
+250,62,15,Kedah,Malaysia,Southeast Asia,10,public_apple
+251,62,15,Kulim,Malaysia,Southeast Asia,10,public_apple
+252,62,15,Penang,Malaysia,Southeast Asia,10,public_apple
+253,62,21,Portugal,Portugal,Europe,10,public_apple
+254,62,22,Singapore,Singapore,Southeast Asia,10,public_apple
+255,62,24,Taiwan,Taiwan,East Asia,10,public_apple
+256,62,27,Oregon,United States,North America,10,public_apple
+257,62,28,Ho Chi Minh,Vietnam,Southeast Asia,10,public_apple
+258,63,4,Zhejiang,China mainland,East Asia,10,public_apple
+259,63,9,Karnataka,India,South Asia,10,public_apple
+260,64,4,Guangdong,China mainland,East Asia,10,public_apple
+261,64,4,Jiangsu,China mainland,East Asia,10,public_apple
+262,65,4,Guangdong,China mainland,East Asia,10,public_apple
+263,65,4,Jiangsu,China mainland,East Asia,10,public_apple
+264,65,4,Sichuan,China mainland,East Asia,10,public_apple
+265,65,4,Tianjin,China mainland,East Asia,10,public_apple
+266,65,9,Maharashtra,India,South Asia,10,public_apple
+267,65,24,Taiwan,Taiwan,East Asia,10,public_apple
+268,66,14,Aomori,Japan,East Asia,10,public_apple
+269,66,14,Tokyo,Japan,East Asia,10,public_apple
+270,66,14,Yamagata,Japan,East Asia,10,public_apple
+271,67,4,Guangdong,China mainland,East Asia,10,public_apple
+272,67,4,Jiangsu,China mainland,East Asia,10,public_apple
+273,67,14,Chiba,Japan,East Asia,10,public_apple
+274,68,4,Jiangsu,China mainland,East Asia,10,public_apple
+275,68,22,Singapore,Singapore,Southeast Asia,10,public_apple
+276,68,23,Incheon,South Korea,East Asia,10,public_apple
+277,68,24,Taiwan,Taiwan,East Asia,10,public_apple
+278,69,4,Jiangsu,China mainland,East Asia,11,public_apple
+279,70,4,Gansu,China mainland,East Asia,11,public_apple
+280,71,4,Jiangsu,China mainland,East Asia,11,public_apple
+281,71,25,Rayong,Thailand,Southeast Asia,11,public_apple
+282,72,14,Kanagawa,Japan,East Asia,11,public_apple
+283,73,4,Guangdong,China mainland,East Asia,11,public_apple
+284,74,4,Jiangsu,China mainland,East Asia,11,public_apple
+285,74,14,Wakayama,Japan,East Asia,11,public_apple
+286,75,4,Shanghai,China mainland,East Asia,11,public_apple
+287,75,14,Mie,Japan,East Asia,11,public_apple
+288,76,4,Jiangsu,China mainland,East Asia,11,public_apple
+289,76,15,Penang,Malaysia,Southeast Asia,11,public_apple
+290,77,4,Jiangsu,China mainland,East Asia,11,public_apple
+291,78,4,Guangdong,China mainland,East Asia,11,public_apple
+292,78,14,Kagoshima,Japan,East Asia,11,public_apple
+293,78,14,Kyoto,Japan,East Asia,11,public_apple
+294,78,14,Miyagi,Japan,East Asia,11,public_apple
+295,78,14,Nagano,Japan,East Asia,11,public_apple
+296,78,14,Niigata,Japan,East Asia,11,public_apple
+297,78,14,Shiga,Japan,East Asia,11,public_apple
+298,78,14,Yamagata,Japan,East Asia,11,public_apple
+299,79,4,Guangdong,China mainland,East Asia,11,public_apple
+300,79,24,Taiwan,Taiwan,East Asia,11,public_apple
+301,80,4,Guangdong,China mainland,East Asia,11,public_apple
+302,80,4,Hunan,China mainland,East Asia,11,public_apple
+303,80,4,Jiangsu,China mainland,East Asia,11,public_apple
+304,80,28,Bac Giang,Vietnam,Southeast Asia,11,public_apple
+305,81,4,Jiangsu,China mainland,East Asia,11,public_apple
+306,81,23,Chungcheongbuk-Do,South Korea,East Asia,11,public_apple
+307,82,4,Guangdong,China mainland,East Asia,12,public_apple
+308,82,4,Jiangsu,China mainland,East Asia,12,public_apple
+309,82,4,Shandong,China mainland,East Asia,12,public_apple
+310,82,23,Gyeonggi-Do,South Korea,East Asia,12,public_apple
+311,82,23,Gyeongsangbuk-Do,South Korea,East Asia,12,public_apple
+312,82,28,Hai Phong,Vietnam,Southeast Asia,12,public_apple
+313,83,23,Gyeonggi-Do,South Korea,East Asia,12,public_apple
+314,83,23,Gyeongsangbuk-Do,South Korea,East Asia,12,public_apple
+315,83,28,Hai Phong,Vietnam,Southeast Asia,12,public_apple
+316,84,4,Guangdong,China mainland,East Asia,12,public_apple
+317,84,4,Jiangsu,China mainland,East Asia,12,public_apple
+318,84,4,Sichuan,China mainland,East Asia,12,public_apple
+319,84,9,Tamil Nadu,India,South Asia,12,public_apple
+320,84,28,Bac Ninh,Vietnam,Southeast Asia,12,public_apple
+321,85,4,Guangdong,China mainland,East Asia,12,public_apple
+322,85,4,Jiangsu,China mainland,East Asia,12,public_apple
+323,85,4,Shanghai,China mainland,East Asia,12,public_apple
+324,86,4,Guangdong,China mainland,East Asia,12,public_apple
+325,87,24,Taiwan,Taiwan,East Asia,12,public_apple
+326,87,27,California,United States,North America,12,public_apple
+327,88,15,Penang,Malaysia,Southeast Asia,12,public_apple
+328,88,22,Singapore,Singapore,Southeast Asia,12,public_apple
+329,89,4,Anhui,China mainland,East Asia,12,public_apple
+330,89,4,Guangdong,China mainland,East Asia,12,public_apple
+331,89,4,Jiangsu,China mainland,East Asia,12,public_apple
+332,89,4,Jiangxi,China mainland,East Asia,12,public_apple
+333,89,4,Zhejiang,China mainland,East Asia,12,public_apple
+334,89,28,Bac Giang,Vietnam,Southeast Asia,12,public_apple
+335,89,28,Nghe An,Vietnam,Southeast Asia,12,public_apple
+336,90,23,Daejeon,South Korea,East Asia,12,public_apple
+337,90,23,Gyeongsangbuk-Do,South Korea,East Asia,12,public_apple
+338,91,4,Guangdong,China mainland,East Asia,12,public_apple
+339,91,4,Jiangsu,China mainland,East Asia,12,public_apple
+340,92,20,Laguna,Philippines,Southeast Asia,12,public_apple
+341,93,4,Shaanxi,China mainland,East Asia,13,public_apple
+342,93,14,Hiroshima,Japan,East Asia,13,public_apple
+343,93,22,Singapore,Singapore,Southeast Asia,13,public_apple
+344,93,24,Taiwan,Taiwan,East Asia,13,public_apple
+345,94,3,Phnom Penh,Cambodia,Southeast Asia,13,public_apple
+346,94,4,Shanghai,China mainland,East Asia,13,public_apple
+347,94,14,Aomori,Japan,East Asia,13,public_apple
+348,94,14,Hokkaido,Japan,East Asia,13,public_apple
+349,94,14,Miyazaki,Japan,East Asia,13,public_apple
+350,94,14,Tokyo,Japan,East Asia,13,public_apple
+351,94,20,Cebu,Philippines,Southeast Asia,13,public_apple
+352,94,25,Lop Buri,Thailand,Southeast Asia,13,public_apple
+353,94,25,Phra Nakhon Si Ayutthaya,Thailand,Southeast Asia,13,public_apple
+354,95,4,Shanghai,China mainland,East Asia,13,public_apple
+355,95,14,Kagoshima,Japan,East Asia,13,public_apple
+356,95,14,Shizuoka,Japan,East Asia,13,public_apple
+357,95,15,Penang,Malaysia,Southeast Asia,13,public_apple
+358,95,17,Sonora,Mexico,North America,13,public_apple
+359,95,22,Singapore,Singapore,Southeast Asia,13,public_apple
+360,95,23,Gyeonggi-Do,South Korea,East Asia,13,public_apple
+361,95,28,Hanoi,Vietnam,Southeast Asia,13,public_apple
+362,96,4,Chengdu,China mainland,East Asia,14,public_apple
+363,96,4,Guangdong,China mainland,East Asia,14,public_apple
+364,96,4,Jiangsu,China mainland,East Asia,14,public_apple
+365,96,8,Saxony,Germany,Europe,14,public_apple
+366,96,14,Aomori,Japan,East Asia,14,public_apple
+367,96,14,Fukui,Japan,East Asia,14,public_apple
+368,96,14,Fukushima,Japan,East Asia,14,public_apple
+369,96,14,Ibaraki,Japan,East Asia,14,public_apple
+370,96,14,Ishikawa,Japan,East Asia,14,public_apple
+371,96,14,Iwate,Japan,East Asia,14,public_apple
+372,96,14,Kagoshima,Japan,East Asia,14,public_apple
+373,96,14,Miyagi,Japan,East Asia,14,public_apple
+374,96,14,Miyazaki,Japan,East Asia,14,public_apple
+375,96,14,Nagano,Japan,East Asia,14,public_apple
+376,96,14,Okayama,Japan,East Asia,14,public_apple
+377,96,14,Shiga,Japan,East Asia,14,public_apple
+378,96,14,Shimane,Japan,East Asia,14,public_apple
+379,96,14,Toyama,Japan,East Asia,14,public_apple
+380,96,15,Perak,Malaysia,Southeast Asia,14,public_apple
+381,96,20,Pampanga,Philippines,Southeast Asia,14,public_apple
+382,96,22,Singapore,Singapore,Southeast Asia,14,public_apple
+383,96,24,Taiwan,Taiwan,East Asia,14,public_apple
+384,96,25,Bangkok,Thailand,Southeast Asia,14,public_apple
+385,96,25,Lamphun,Thailand,Southeast Asia,14,public_apple
+386,96,27,California,United States,North America,14,public_apple
+387,96,27,Texas,United States,North America,14,public_apple
+388,96,27,Vermont,United States,North America,14,public_apple
+389,96,28,Da Nang,Vietnam,Southeast Asia,14,public_apple
+390,96,28,Tien Giang,Vietnam,Southeast Asia,14,public_apple
+391,97,4,Shanghai,China mainland,East Asia,14,public_apple
+392,97,28,Hai Duong,Vietnam,Southeast Asia,14,public_apple
+393,98,4,Jiangsu,China mainland,East Asia,14,public_apple
+394,98,24,Taiwan,Taiwan,East Asia,14,public_apple
+395,99,14,Tokushima,Japan,East Asia,14,public_apple
+396,100,4,Guangdong,China mainland,East Asia,14,public_apple
+397,100,20,Laguna,Philippines,Southeast Asia,14,public_apple
+398,100,25,Phra Nakhon Si Ayutthaya,Thailand,Southeast Asia,14,public_apple
+399,101,14,Hyogo,Japan,East Asia,14,public_apple
+400,101,14,Ishikawa,Japan,East Asia,14,public_apple
+401,102,4,Guangdong,China mainland,East Asia,15,public_apple
+402,102,4,Shanghai,China mainland,East Asia,15,public_apple
+403,102,14,Aichi,Japan,East Asia,15,public_apple
+404,102,14,Hiroshima,Japan,East Asia,15,public_apple
+405,102,14,Mie,Japan,East Asia,15,public_apple
+406,102,14,Osaka,Japan,East Asia,15,public_apple
+407,102,14,Toyohashi,Japan,East Asia,15,public_apple
+408,102,23,Gyeonggi-Do,South Korea,East Asia,15,public_apple
+409,103,4,Guangdong,China mainland,East Asia,15,public_apple
+410,103,4,Jiangsu,China mainland,East Asia,15,public_apple
+411,103,14,Ibaraki,Japan,East Asia,15,public_apple
+412,103,25,Phra Nakhon Si Ayutthaya,Thailand,Southeast Asia,15,public_apple
+413,103,28,Hung Yen,Vietnam,Southeast Asia,15,public_apple
+414,104,20,Laguna,Philippines,Southeast Asia,15,public_apple
+415,104,22,Singapore,Singapore,Southeast Asia,15,public_apple
+416,104,24,Taiwan,Taiwan,East Asia,15,public_apple
+417,105,4,Jiangsu,China mainland,East Asia,15,public_apple
+418,105,4,Shanghai,China mainland,East Asia,15,public_apple
+419,105,8,Dresden,Germany,Europe,15,public_apple
+420,105,14,Okayama,Japan,East Asia,15,public_apple
+421,105,19,Nijmegen,Netherlands,Europe,15,public_apple
+422,105,22,Singapore,Singapore,Southeast Asia,15,public_apple
+423,105,24,Taiwan,Taiwan,East Asia,15,public_apple
+424,105,25,Chachoengsao,Thailand,Southeast Asia,15,public_apple
+425,105,25,Phra Nakhon Si Ayutthaya,Thailand,Southeast Asia,15,public_apple
+426,106,4,Guangdong,China mainland,East Asia,16,public_apple
+427,106,4,Jiangsu,China mainland,East Asia,16,public_apple
+428,106,4,Shanghai,China mainland,East Asia,16,public_apple
+429,106,4,Sichuan,China mainland,East Asia,16,public_apple
+430,106,6,Zlin,Czech Republic,Europe,16,public_apple
+431,106,9,Tamil Nadu,India,South Asia,16,public_apple
+432,106,12,Israel,Israel,West Asia,16,public_apple
+433,106,14,Chubu,Japan,East Asia,16,public_apple
+434,106,14,Fukushima,Japan,East Asia,16,public_apple
+435,106,14,Niigata,Japan,East Asia,16,public_apple
+436,106,14,Okayama,Japan,East Asia,16,public_apple
+437,106,14,Toyama,Japan,East Asia,16,public_apple
+438,106,15,Negeri Sembilan,Malaysia,Southeast Asia,16,public_apple
+439,106,15,Penang,Malaysia,Southeast Asia,16,public_apple
+440,106,15,Selangor,Malaysia,Southeast Asia,16,public_apple
+441,106,20,Cebu,Philippines,Southeast Asia,16,public_apple
+442,106,20,Laguna,Philippines,Southeast Asia,16,public_apple
+443,106,20,Tarlac,Philippines,Southeast Asia,16,public_apple
+444,106,22,Singapore,Singapore,Southeast Asia,16,public_apple
+445,106,23,Gyeonggi-Do,South Korea,East Asia,16,public_apple
+446,106,24,Taiwan,Taiwan,East Asia,16,public_apple
+447,106,25,Ayutthaya,Thailand,Southeast Asia,16,public_apple
+448,106,25,Bangkok,Thailand,Southeast Asia,16,public_apple
+449,106,25,Chachoengsao,Thailand,Southeast Asia,16,public_apple
+450,106,25,Phra Nakhon Si Ayutthaya,Thailand,Southeast Asia,16,public_apple
+451,106,27,Arizona,United States,North America,16,public_apple
+452,106,27,Idaho,United States,North America,16,public_apple
+453,106,27,Maine,United States,North America,16,public_apple
+454,106,27,Oregon,United States,North America,16,public_apple
+455,106,27,Pennsylvania,United States,North America,16,public_apple
+456,106,27,Texas,United States,North America,16,public_apple
+457,106,27,Utah,United States,North America,16,public_apple
+458,107,4,Guangdong,China mainland,East Asia,16,public_apple
+459,108,23,Gwangju,South Korea,East Asia,16,public_apple
+460,108,24,Taiwan,Taiwan,East Asia,16,public_apple
+461,109,4,Jiangsu,China mainland,East Asia,16,public_apple
+462,109,4,Shanghai,China mainland,East Asia,16,public_apple
+463,109,9,Tamil Nadu,India,South Asia,16,public_apple
+464,110,4,Guangdong,China mainland,East Asia,16,public_apple
+465,110,4,Henan,China mainland,East Asia,16,public_apple
+466,110,4,Jiangsu,China mainland,East Asia,16,public_apple
+467,111,4,Chongqing,China mainland,East Asia,16,public_apple
+468,111,4,Guangdong,China mainland,East Asia,16,public_apple
+469,111,4,Jiangsu,China mainland,East Asia,16,public_apple
+470,112,24,Taiwan,Taiwan,East Asia,16,public_apple
+471,113,4,Shanghai,China mainland,East Asia,17,public_apple
+472,113,23,Gyeonggi-Do,South Korea,East Asia,17,public_apple
+473,114,14,Kagoshima,Japan,East Asia,17,public_apple
+474,114,14,Miyagi,Japan,East Asia,17,public_apple
+475,114,14,Oita,Japan,East Asia,17,public_apple
+476,114,14,Yamagata,Japan,East Asia,17,public_apple
+477,114,15,Perak,Malaysia,Southeast Asia,17,public_apple
+478,114,24,Taiwan,Taiwan,East Asia,17,public_apple
+479,114,25,Chachoengsao,Thailand,Southeast Asia,17,public_apple
+480,114,25,Phra Nakhon Si Ayutthaya,Thailand,Southeast Asia,17,public_apple
+481,114,27,Texas,United States,North America,17,public_apple
+482,115,4,Guangdong,China mainland,East Asia,17,public_apple
+483,116,4,Beijing,China mainland,East Asia,17,public_apple
+484,116,4,Guangdong,China mainland,East Asia,17,public_apple
+485,116,4,Jiangsu,China mainland,East Asia,17,public_apple
+486,116,4,Shandong,China mainland,East Asia,17,public_apple
+487,116,5,Heredia,Costa Rica,North America,17,public_apple
+488,116,14,Toyama,Japan,East Asia,17,public_apple
+489,116,15,Perak,Malaysia,Southeast Asia,17,public_apple
+490,116,22,Singapore,Singapore,Southeast Asia,17,public_apple
+491,116,23,Gwangju,South Korea,East Asia,17,public_apple
+492,116,23,Gyeongsangbuk-Do,South Korea,East Asia,17,public_apple
+493,116,23,Incheon,South Korea,East Asia,17,public_apple
+494,116,24,Taiwan,Taiwan,East Asia,17,public_apple
+495,116,27,New York,United States,North America,17,public_apple
+496,116,27,North Carolina,United States,North America,17,public_apple
+497,116,27,Oregon,United States,North America,17,public_apple
+498,116,27,Texas,United States,North America,17,public_apple
+499,116,27,Vermont,United States,North America,17,public_apple
+500,117,4,Zhejiang,China mainland,East Asia,17,public_apple
+501,118,4,Beijing,China mainland,East Asia,18,public_apple
+502,118,4,Shanghai,China mainland,East Asia,18,public_apple
+503,118,4,Tianjin,China mainland,East Asia,18,public_apple
+504,118,8,Dresden,Germany,Europe,18,public_apple
+505,118,20,Laguna,Philippines,Southeast Asia,18,public_apple
+506,118,22,Singapore,Singapore,Southeast Asia,18,public_apple
+507,118,23,Chungcheongbuk-Do,South Korea,East Asia,18,public_apple
+508,118,23,Gwangju,South Korea,East Asia,18,public_apple
+509,118,23,Gyeonggi-Do,South Korea,East Asia,18,public_apple
+510,118,23,Incheon,South Korea,East Asia,18,public_apple
+511,118,24,Taiwan,Taiwan,East Asia,18,public_apple
+512,118,27,New York,United States,North America,18,public_apple
+513,118,27,Texas,United States,North America,18,public_apple
+514,119,4,Chongqing,China mainland,East Asia,18,public_apple
+515,119,4,Shanghai,China mainland,East Asia,18,public_apple
+516,119,25,Chon Buri,Thailand,Southeast Asia,18,public_apple
+517,119,28,Nam Dinh,Vietnam,Southeast Asia,18,public_apple
+518,120,4,Guangdong,China mainland,East Asia,18,public_apple
+519,120,4,Henan,China mainland,East Asia,18,public_apple
+520,120,4,Jiangsu,China mainland,East Asia,18,public_apple
+521,120,4,Shanghai,China mainland,East Asia,18,public_apple
+522,120,4,Sichuan,China mainland,East Asia,18,public_apple
+523,120,28,Bac Ninh,Vietnam,Southeast Asia,18,public_apple
+524,121,4,Guangdong,China mainland,East Asia,18,public_apple
+525,121,4,Jiangsu,China mainland,East Asia,18,public_apple
+526,122,4,Sichuan,China mainland,East Asia,18,public_apple
+527,122,14,Shiga,Japan,East Asia,18,public_apple
+528,122,15,Penang,Malaysia,Southeast Asia,18,public_apple
+529,122,24,Taiwan,Taiwan,East Asia,18,public_apple
+530,122,27,California,United States,North America,18,public_apple
+531,122,27,Minnesota,United States,North America,18,public_apple
+532,123,4,Jiangsu,China mainland,East Asia,18,public_apple
+533,123,8,Reutlingen,Germany,Europe,18,public_apple
+534,124,4,Tianjin,China mainland,East Asia,19,public_apple
+535,124,14,Fukuoka,Japan,East Asia,19,public_apple
+536,124,14,Ibaraki,Japan,East Asia,19,public_apple
+537,124,14,Kyoto,Japan,East Asia,19,public_apple
+538,124,14,Okayama,Japan,East Asia,19,public_apple
+539,124,15,Kelantan,Malaysia,Southeast Asia,19,public_apple
+540,124,20,Cavite,Philippines,Southeast Asia,19,public_apple
+541,124,25,Pathum Thani,Thailand,Southeast Asia,19,public_apple
+542,125,4,Guangdong,China mainland,East Asia,19,public_apple
+543,125,4,Shanghai,China mainland,East Asia,19,public_apple
+544,125,22,Singapore,Singapore,Southeast Asia,19,public_apple
+545,125,27,Indiana,United States,North America,19,public_apple
+546,126,4,Tianjin,China mainland,East Asia,19,public_apple
+547,126,20,Laguna,Philippines,Southeast Asia,19,public_apple
+548,126,23,Busan,South Korea,East Asia,19,public_apple
+549,126,23,Sejong,South Korea,East Asia,19,public_apple
+550,126,25,Chachoengsao,Thailand,Southeast Asia,19,public_apple
+551,127,4,Jiangsu,China mainland,East Asia,19,public_apple
+552,127,4,Shaanxi,China mainland,East Asia,19,public_apple
+553,127,23,Chungcheongnam-Do,South Korea,East Asia,19,public_apple
+554,127,23,Gyeonggi-Do,South Korea,East Asia,19,public_apple
+555,127,27,Texas,United States,North America,19,public_apple
+556,127,28,Bac Ninh,Vietnam,Southeast Asia,19,public_apple
+557,128,4,Tianjin,China mainland,East Asia,19,public_apple
+558,128,23,Chungcheongnam-Do,South Korea,East Asia,19,public_apple
+559,129,4,Fujian,China mainland,East Asia,19,public_apple
+560,130,4,Shandong,China mainland,East Asia,19,public_apple
+561,131,4,Henan,China mainland,East Asia,20,public_apple
+562,131,4,Jiangsu,China mainland,East Asia,20,public_apple
+563,131,4,Shandong,China mainland,East Asia,20,public_apple
+564,131,4,Sichuan,China mainland,East Asia,20,public_apple
+565,131,28,Bac Ninh,Vietnam,Southeast Asia,20,public_apple
+566,132,4,Jiangsu,China mainland,East Asia,20,public_apple
+567,132,14,Ishikawa,Japan,East Asia,20,public_apple
+568,132,14,Mie,Japan,East Asia,20,public_apple
+569,132,28,Binh Duong,Vietnam,Southeast Asia,20,public_apple
+570,133,4,Guangdong,China mainland,East Asia,20,public_apple
+571,134,4,Guangdong,China mainland,East Asia,20,public_apple
+572,134,28,Bac Giang,Vietnam,Southeast Asia,20,public_apple
+573,135,4,Guangdong,China mainland,East Asia,20,public_apple
+574,136,4,Guangdong,China mainland,East Asia,20,public_apple
+575,137,4,Jiangsu,China mainland,East Asia,20,public_apple
+576,138,4,Beijing,China mainland,East Asia,20,public_apple
+577,138,4,Guangdong,China mainland,East Asia,20,public_apple
+578,138,4,Jiangsu,China mainland,East Asia,20,public_apple
+579,138,28,Vinh Phuc,Vietnam,Southeast Asia,20,public_apple
+580,139,4,Guangdong,China mainland,East Asia,20,public_apple
+581,139,4,Henan,China mainland,East Asia,20,public_apple
+582,139,4,Jiangsu,China mainland,East Asia,20,public_apple
+583,139,4,Shanghai,China mainland,East Asia,20,public_apple
+584,139,4,Sichuan,China mainland,East Asia,20,public_apple
+585,139,9,Karnataka,India,South Asia,20,public_apple
+586,139,28,Bac Ninh,Vietnam,Southeast Asia,20,public_apple
+587,140,4,Jiangsu,China mainland,East Asia,20,public_apple
+588,140,24,Taiwan,Taiwan,East Asia,20,public_apple
+589,141,4,Jiangsu,China mainland,East Asia,20,public_apple
+590,142,4,Chongqing,China mainland,East Asia,20,public_apple
+591,142,4,Jiangsu,China mainland,East Asia,20,public_apple
+592,142,23,Chungcheongbuk-Do,South Korea,East Asia,20,public_apple
+593,142,23,Gyeonggi-Do,South Korea,East Asia,20,public_apple
+594,143,4,Guangdong,China mainland,East Asia,21,public_apple
+595,143,14,Osaka,Japan,East Asia,21,public_apple
+596,143,17,Baja California,Mexico,North America,21,public_apple
+597,143,22,Singapore,Singapore,Southeast Asia,21,public_apple
+598,143,23,Gwangju,South Korea,East Asia,21,public_apple
+599,143,23,Gyeonggi-Do,South Korea,East Asia,21,public_apple
+600,143,23,Incheon,South Korea,East Asia,21,public_apple
+601,143,24,Taiwan,Taiwan,East Asia,21,public_apple
+602,143,27,California,United States,North America,21,public_apple
+603,143,27,Massachusetts,United States,North America,21,public_apple
+604,143,27,Texas,United States,North America,21,public_apple
+605,143,27,Vermont,United States,North America,21,public_apple
+606,144,4,Jiangsu,China,East Asia,21,public_apple
+607,144,27,Georgia,United States,North America,21,public_apple
+608,145,14,Aichi,Japan,East Asia,21,public_apple
+609,145,14,Kagoshima,Japan,East Asia,21,public_apple
+610,145,14,Kumamoto,Japan,East Asia,21,public_apple
+611,145,14,Miyagi,Japan,East Asia,21,public_apple
+612,145,14,Miyazaki,Japan,East Asia,21,public_apple
+613,145,14,Nagasaki,Japan,East Asia,21,public_apple
+614,145,14,Oita,Japan,East Asia,21,public_apple
+615,145,14,Yamagata,Japan,East Asia,21,public_apple
+616,145,15,Perak,Malaysia,Southeast Asia,21,public_apple
+617,145,23,Chungcheongbuk-Do,South Korea,East Asia,21,public_apple
+618,145,24,Taiwan,Taiwan,East Asia,21,public_apple
+619,145,25,Pathum Thani,Thailand,Southeast Asia,21,public_apple
+620,146,4,Guangdong,China mainland,East Asia,22,public_apple
+621,146,4,Jiangsu,China mainland,East Asia,22,public_apple
+622,146,4,Jiangxi,China mainland,East Asia,22,public_apple
+623,146,4,Shandong,China mainland,East Asia,22,public_apple
+624,146,4,Shanghai,China mainland,East Asia,22,public_apple
+625,146,7,Auvergne-Rhône-Alpes,France,Europe,22,public_apple
+626,146,7,Centre-Val De Loire,France,Europe,22,public_apple
+627,146,7,Provence-Alpes-Còte D'Azur,France,Europe,22,public_apple
+628,146,13,Lombardy,Italy,Europe,22,public_apple
+629,146,13,Sicily,Italy,Europe,22,public_apple
+630,146,15,Johor,Malaysia,Southeast Asia,22,public_apple
+631,146,15,Perak,Malaysia,Southeast Asia,22,public_apple
+632,146,15,Selangor,Malaysia,Southeast Asia,22,public_apple
+633,146,16,Malta,Malta,Europe,22,public_apple
+634,146,18,Casablanca-Settat,Morocco,Africa,22,public_apple
+635,146,20,Laguna,Philippines,Southeast Asia,22,public_apple
+636,146,22,Singapore,Singapore,Southeast Asia,22,public_apple
+637,146,23,Gwangju,South Korea,East Asia,22,public_apple
+638,146,23,Incheon,South Korea,East Asia,22,public_apple
+639,146,24,Taiwan,Taiwan,East Asia,22,public_apple
+640,146,25,Bangkok,Thailand,Southeast Asia,22,public_apple
+641,146,25,Chachoengsao,Thailand,Southeast Asia,22,public_apple
+642,146,27,Washington,United States,North America,22,public_apple
+643,147,4,Guangdong,China mainland,East Asia,22,public_apple
+644,147,4,Hebei,China mainland,East Asia,22,public_apple
+645,147,4,Jiangsu,China mainland,East Asia,22,public_apple
+646,148,4,Guangdong,China mainland,East Asia,22,public_apple
+647,148,4,Hunan,China mainland,East Asia,22,public_apple
+648,149,4,Jiangsu,China mainland,East Asia,22,public_apple
+649,149,14,Ehime,Japan,East Asia,22,public_apple
+650,150,4,Guangdong,China mainland,East Asia,22,public_apple
+651,150,14,Shiga,Japan,East Asia,22,public_apple
+652,150,20,Laguna,Philippines,Southeast Asia,22,public_apple
+653,150,28,Hanoi,Vietnam,Southeast Asia,22,public_apple
+654,151,4,Zhejiang,China mainland,East Asia,22,public_apple
+655,152,4,Jiangsu,China mainland,East Asia,23,public_apple
+656,153,4,Guangdong,China mainland,East Asia,23,public_apple
+657,153,4,Zhejiang,China mainland,East Asia,23,public_apple
+658,153,9,Uttar Pradesh,India,South Asia,23,public_apple
+659,153,28,Bac Giang,Vietnam,Southeast Asia,23,public_apple
+660,154,4,Jiangsu,China mainland,East Asia,23,public_apple
+661,155,4,Jiangsu,China mainland,East Asia,23,public_apple
+662,156,4,Jiangsu,China mainland,East Asia,23,public_apple
+663,157,14,Ibaraki,Japan,East Asia,23,public_apple
+664,158,24,Taiwan,Taiwan,East Asia,23,public_apple
+665,159,4,Shanghai,China mainland,East Asia,23,public_apple
+666,159,22,Singapore,Singapore,Southeast Asia,23,public_apple
+667,159,24,Taiwan,Taiwan,East Asia,23,public_apple
+668,160,4,Anhui,China mainland,East Asia,23,public_apple
+669,160,4,Jiangsu,China mainland,East Asia,23,public_apple
+670,161,4,Guangdong,China mainland,East Asia,23,public_apple
+671,161,14,Fukushima,Japan,East Asia,23,public_apple
+672,161,14,Gunma,Japan,East Asia,23,public_apple
+673,161,14,Niigata,Japan,East Asia,23,public_apple
+674,161,14,Wakayama,Japan,East Asia,23,public_apple
+675,161,15,Sarawak,Malaysia,Southeast Asia,23,public_apple
+676,161,20,Cebu,Philippines,Southeast Asia,23,public_apple
+677,161,23,Gyeongsangnam-Do,South Korea,East Asia,23,public_apple
+678,162,9,Tamil Nadu,India,South Asia,23,public_apple
+679,163,4,Fujian,China mainland,East Asia,24,public_apple
+680,163,4,Guangdong,China mainland,East Asia,24,public_apple
+681,163,4,Liaoning,China mainland,East Asia,24,public_apple
+682,163,4,Shandong,China mainland,East Asia,24,public_apple
+683,163,8,Rodenberg,Germany,Europe,24,public_apple
+684,163,9,Haryana,India,South Asia,24,public_apple
+685,163,14,Akita,Japan,East Asia,24,public_apple
+686,163,14,Iwate,Japan,East Asia,24,public_apple
+687,163,14,Nagano,Japan,East Asia,24,public_apple
+688,163,14,Yamagata,Japan,East Asia,24,public_apple
+689,163,14,Yamanashi,Japan,East Asia,24,public_apple
+690,164,4,Jiangsu,China mainland,East Asia,24,public_apple
+691,164,4,Sichuan,China mainland,East Asia,24,public_apple
+692,164,8,Bavaria,Germany,Europe,24,public_apple
+693,164,14,Fukushima,Japan,East Asia,24,public_apple
+694,164,14,Ibaraki,Japan,East Asia,24,public_apple
+695,164,14,Niigata,Japan,East Asia,24,public_apple
+696,164,15,Malacca (Melaka),Malaysia,Southeast Asia,24,public_apple
+697,164,15,Selangor,Malaysia,Southeast Asia,24,public_apple
+698,164,20,Metro Manila,Philippines,Southeast Asia,24,public_apple
+699,164,20,Pampanga,Philippines,Southeast Asia,24,public_apple
+700,164,22,Singapore,Singapore,Southeast Asia,24,public_apple
+701,164,23,Gyeonggi-Do,South Korea,East Asia,24,public_apple
+702,164,24,Taiwan,Taiwan,East Asia,24,public_apple
+703,164,25,Ayutthaya,Thailand,Southeast Asia,24,public_apple
+704,164,27,Maine,United States,North America,24,public_apple
+705,164,27,Texas,United States,North America,24,public_apple
+706,164,27,Utah,United States,North America,24,public_apple
+707,165,4,Fujian,China mainland,East Asia,24,public_apple
+708,165,4,Guangdong,China mainland,East Asia,24,public_apple
+709,166,24,Taiwan,Taiwan,East Asia,24,public_apple
+710,167,4,Fujian,China mainland,East Asia,24,public_apple
+711,168,24,Taiwan,Taiwan,East Asia,24,public_apple
+712,169,4,Hubei,China mainland,East Asia,24,public_apple
+713,169,4,Jiangsu,China mainland,East Asia,24,public_apple
+714,170,14,Nagasaki,Japan,East Asia,24,public_apple
+715,171,4,Chongqing,China mainland,East Asia,25,public_apple
+716,171,4,Zhejiang,China mainland,East Asia,25,public_apple
+717,171,14,Aomori,Japan,East Asia,25,public_apple
+718,171,24,Taiwan,Taiwan,East Asia,25,public_apple
+719,172,4,Jiangsu,China mainland,East Asia,25,public_apple
+720,172,14,Hokkaido,Japan,East Asia,25,public_apple
+721,172,24,Taiwan,Taiwan,East Asia,25,public_apple
+722,173,4,Jiangsu,China mainland,East Asia,25,public_apple
+723,173,4,Shanghai,China mainland,East Asia,25,public_apple
+724,174,24,Taiwan,Taiwan,East Asia,25,public_apple
+725,175,4,Guangdong,China mainland,East Asia,25,public_apple
+726,175,22,Singapore,Singapore,Southeast Asia,25,public_apple
+727,175,25,Bangkok,Thailand,Southeast Asia,25,public_apple
+728,175,25,Chachoengsao,Thailand,Southeast Asia,25,public_apple
+729,176,8,Baden-Württemberg,Germany,Europe,25,public_apple
+730,176,8,Bavaria,Germany,Europe,25,public_apple
+731,177,4,Jiangsu,China mainland,East Asia,25,public_apple
+732,178,4,Shanghai,China mainland,East Asia,25,public_apple
+733,178,14,Mie,Japan,East Asia,25,public_apple
+734,178,15,Penang,Malaysia,Southeast Asia,25,public_apple
+735,179,24,Taiwan,Taiwan,East Asia,25,public_apple
+736,180,4,Guangdong,China mainland,East Asia,25,public_apple
+737,180,4,Yunnan,China mainland,East Asia,25,public_apple
+738,180,4,Zhejiang,China mainland,East Asia,25,public_apple
+739,181,4,Guangdong,China mainland,East Asia,25,public_apple
+740,181,4,Jiangsu,China mainland,East Asia,25,public_apple
+741,181,9,Karnataka,India,South Asia,25,public_apple
+742,182,4,Fujian,China mainland,East Asia,26,public_apple
+743,182,4,Guangdong,China mainland,East Asia,26,public_apple
+744,182,4,Jiangsu,China mainland,East Asia,26,public_apple
+745,182,4,Shanghai,China mainland,East Asia,26,public_apple
+746,182,10,Mukakuning,Indonesia,Southeast Asia,26,public_apple
+747,182,17,Nuevo Leon,Mexico,North America,26,public_apple
+748,182,17,Tamaulipas,Mexico,North America,26,public_apple
+749,182,24,Taiwan,Taiwan,East Asia,26,public_apple
+750,182,25,Chachoengsao,Thailand,Southeast Asia,26,public_apple
+751,182,28,Dong Nai,Vietnam,Southeast Asia,26,public_apple
+752,183,23,Gyeonggi-Do,South Korea,East Asia,26,public_apple
+753,183,28,Vinh Phuc,Vietnam,Southeast Asia,26,public_apple
+754,184,4,Zhejiang,China mainland,East Asia,26,public_apple
+755,185,4,Guangdong,China mainland,East Asia,26,public_apple
+756,185,4,Hebei,China mainland,East Asia,26,public_apple
+757,185,4,Jiangsu,China mainland,East Asia,26,public_apple
+758,185,9,Tamil Nadu,India,South Asia,26,public_apple
+759,186,4,Guangdong,China mainland,East Asia,26,public_apple
+760,187,4,Chongqing,China mainland,East Asia,26,public_apple
+761,187,4,Guangdong,China mainland,East Asia,26,public_apple

@@ -1,0 +1,188 @@
+﻿supplier_id,supplier_name,clean_energy_program_flag,source_page,source_type
+1,3M,1,2,public_apple
+2,AAC Acoustic Technologies Holdings Incorporated,1,2,public_apple
+3,"Advanced Semiconductor Engineering Technology Holding Co., Ltd.",1,2,public_apple
+4,AGC Incorporated,1,2,public_apple
+5,AKM Meadville Electronics (Xiamen) Company Limited,1,2,public_apple
+6,Alpha and Omega Semiconductor Limited,1,2,public_apple
+7,Alps Alpine Company Limited,1,3,public_apple
+8,Amkor Technology Incorporated,1,3,public_apple
+9,Amphenol Corporation,1,3,public_apple
+10,ams-OSRAM AG,1,3,public_apple
+11,Analog Devices Incorporated,1,4,public_apple
+12,AT & S Austria Technologie & Systemtechnik AG,1,4,public_apple
+13,"Baoji Titanium Industry Co., Ltd.",1,4,public_apple
+14,"Baotou Inst Magnetic New Materials Co., Ltd.",1,4,public_apple
+15,"Beijing Zhong Ke San Huan High-Tech Co., Ltd.",1,4,public_apple
+16,"Bichamp Cutting Technology (Hunan) Co., Ltd",1,4,public_apple
+17,Biel Crystal Manufactory Limited,1,4,public_apple
+18,BOE Technology Group Company Limited,1,4,public_apple
+19,Boyd Corporation,1,4,public_apple
+20,Broadcom Limited,1,5,public_apple
+21,Bumchun Precision Company Limited,1,5,public_apple
+22,BYD Company Limited,1,5,public_apple
+23,Career Technology (Mfg.) Company Limited,1,5,public_apple
+24,Catcher Technology Company Limited,1,5,public_apple
+25,Cathay Tat Ming (HK) Company Limited,1,5,public_apple
+26,Cheng Uei Precision Industry Company Limited (Foxlink),1,5,public_apple
+27,Chengdu Homin Technology Company Limited,1,5,public_apple
+28,China Circuit Technology (Shantou) Corporation,1,5,public_apple
+29,Cirrus Logic Incorporated,1,6,public_apple
+30,CN Innovations Holdings Limited,1,6,public_apple
+31,Coherent Corporation,1,6,public_apple
+32,Compal Electronics Incorporated,1,6,public_apple
+33,Compeq Manufacturing Company Limited,1,6,public_apple
+34,Corning Incorporated,1,6,public_apple
+35,Cosmosupplylab Limited,1,6,public_apple
+36,Cowell E Holdings Incorporated,1,6,public_apple
+37,"Crystal-Optech Co., Ltd.",1,6,public_apple
+38,CymMetrik Enterprise Company Limited,1,6,public_apple
+39,Delta Electronics Incorporated,1,7,public_apple
+40,Derkwoo Electronics Company Limited,1,7,public_apple
+41,Dexerials Corporation,1,7,public_apple
+42,Diodes Incorporated,1,7,public_apple
+43,Dynapack International Technology Corporation,1,7,public_apple
+44,Flex Limited,1,7,public_apple
+45,Flexium Interconnect Incorporated,1,7,public_apple
+46,Fujian Nanping Aluminium Company Limited,1,7,public_apple
+47,Fujikura Limited,1,8,public_apple
+48,General Interface Solution Limited,1,8,public_apple
+49,Genius Electronic Optical Company Limited,1,8,public_apple
+50,GigaDevice Semiconductor Incorporated,1,8,public_apple
+51,Global Lighting Technologies,1,8,public_apple
+52,GoerTek Incorporated,1,8,public_apple
+53,Golden Arrow Printing Company Limited,1,8,public_apple
+54,Hama Naka Shoukin Industry Company Limited,1,8,public_apple
+55,"Henkel AG & Company, KGaA",1,8,public_apple
+56,Hi-P International Limited,1,8,public_apple
+57,Hirose Electric Company Limited,1,8,public_apple
+58,Hon Hai Precision Industry Company Limited (Foxconn),1,9,public_apple
+59,IDEMIA Group,1,9,public_apple
+60,INB Electronics Limited,1,9,public_apple
+61,Infineon Technologies AG,1,9,public_apple
+62,Intel Corporation,0,10,public_apple
+63,Interplex Holdings Pte. Ltd.,1,10,public_apple
+64,J.Pond Industry (Dongguan) Company Limited,1,10,public_apple
+65,Jabil Incorporated,1,10,public_apple
+66,Japan Aviation Electronics Industry Limited,1,10,public_apple
+67,Japan Display Incorporated,1,10,public_apple
+68,JCET Group Company Limited,1,10,public_apple
+69,"Jiangsu Kangrui New Material Technology Co.,Ltd.",1,11,public_apple
+70,"Jiuquan Iron & Steel (Group) Co., Ltd.",1,11,public_apple
+71,Jones Tech PLC,1,11,public_apple
+72,JX Nippon Mining & Metals Corporation (Eneos Holding),1,11,public_apple
+73,Kam Kiu Aluminium Products Group Limited,1,11,public_apple
+74,Keiwa Inc.,1,11,public_apple
+75,Kioxia Holdings Corporation,1,11,public_apple
+76,Knowles Corporation,1,11,public_apple
+77,Kunshan Kersen Science and Technology Company Limited,1,11,public_apple
+78,Kyocera Corporation,1,11,public_apple
+79,Largan Precision Company Limited,1,11,public_apple
+80,Lens Technology Company Limited,1,11,public_apple
+81,LG Energy Solution,1,11,public_apple
+82,LG Display Company Limited,1,12,public_apple
+83,LG Innotek Company Limited,1,12,public_apple
+84,Lingyi iTech (Guangdong) Company,1,12,public_apple
+85,Lite-On Technology Corporation,1,12,public_apple
+86,Luen Fung Group,1,12,public_apple
+87,Lumentum Holdings Incorporated,1,12,public_apple
+88,Lumileds Holding B.V.,1,12,public_apple
+89,Luxshare Precision Industry Company Limited,1,12,public_apple
+90,"LX Semicon Co., Ltd.",1,12,public_apple
+91,Marian Incorporated,1,12,public_apple
+92,MicroChip Technology Incorporated,0,12,public_apple
+93,Micron Technology Incorporated,1,13,public_apple
+94,MinebeaMitsumi Incorporated,1,13,public_apple
+95,Molex Incorporated,1,13,public_apple
+96,Murata Manufacturing Company Limited,1,14,public_apple
+97,Nanofilm Technologies International Private Limited,1,14,public_apple
+98,Nan Ya PCB Corporation,1,14,public_apple
+99,Nichia Corporation,1,14,public_apple
+100,Nidec Corporation,1,14,public_apple
+101,Nissha Company Limited,1,14,public_apple
+102,Nitto Denko Corporation,1,15,public_apple
+103,NOK Corporation,1,15,public_apple
+104,Nordic Semiconductor ASA,1,15,public_apple
+105,NXP Semiconductors N.V.,1,15,public_apple
+106,ON Semiconductor Corporation,1,16,public_apple
+107,Paishing Technology Company,1,16,public_apple
+108,Parade Technologies Limited,1,16,public_apple
+109,Pegatron Corporation,1,16,public_apple
+110,Phone In Mag-Electronics Company Limited,1,16,public_apple
+111,Pioneer Material Precision Tech Company Limited,1,16,public_apple
+112,Platinum Optics Technology Incorporated,1,16,public_apple
+113,POSCO International,1,17,public_apple
+114,Power Integrations Incorporated,1,17,public_apple
+115,Primax Electronics Limited,1,17,public_apple
+116,Qorvo Incorporated,1,17,public_apple
+117,Quadrant Solutions,1,17,public_apple
+118,Qualcomm Incorporated,0,18,public_apple
+119,Quanta Computer Incorporated,1,18,public_apple
+120,R.R. Donnelley and Sons Company,1,18,public_apple
+121,Radiant Opto-Electronics Corporation,1,18,public_apple
+122,Renesas Electronics Corporation,1,18,public_apple
+123,Robert Bosch GmbH,1,18,public_apple
+124,Rohm Company Limited,1,19,public_apple
+125,SABIC - Saudi Arabian Oil Company,1,19,public_apple
+126,Samsung Electro-Mechanics Company Limited,1,19,public_apple
+127,Samsung Electronics Company Limited,1,19,public_apple
+128,Samsung SDI Company Limited,1,19,public_apple
+129,"San'an Optoelectronics Co., Ltd.",1,19,public_apple
+130,Shandong Innovation Group,1,19,public_apple
+131,Shanghai Industrial Holdings Limited,1,20,public_apple
+132,Sharp Corporation,1,20,public_apple
+133,"Shenzhen BSC technology Co., Ltd.",1,20,public_apple
+134,Shenzhen Desay Battery Technology Company Limited,1,20,public_apple
+135,Shenzhen Everwin Precision Technology Company Limited,1,20,public_apple
+136,"Shenzhen Forceblack Technology Co., Ltd",1,20,public_apple
+137,"Shenzhen Linkconn Electronics Co., Ltd.",1,20,public_apple
+138,Shenzhen Sunway Communication Company Limited,1,20,public_apple
+139,Shenzhen YUTO Packaging Technology Company Limited,1,20,public_apple
+140,Shin Zu Shing Company Limited,1,20,public_apple
+141,Simplo Technology Company Limited,1,20,public_apple
+142,SK hynix Incorporated,1,20,public_apple
+143,Skyworks Solutions Incorporated,1,21,public_apple
+144,Solvay S.A.,1,21,public_apple
+145,Sony Corporation,1,21,public_apple
+146,STMicroelectronics N.V.,1,22,public_apple
+147,Stora Enso Oyj,1,22,public_apple
+148,Sumida Corporation,1,22,public_apple
+149,Sumitomo Chemical Company Limited,1,22,public_apple
+150,Sumitomo Electric Industries Limited,1,22,public_apple
+151,"Sunny Optical Technology Co., Ltd.",1,22,public_apple
+152,Sunrex Technology Corporation,1,23,public_apple
+153,Sunwoda Electronic Company Limited,1,23,public_apple
+154,Suzhou Anjie Technology Company Limited,1,23,public_apple
+155,Suzhou Dongshan Precision Manufacturing Company Limited,1,23,public_apple
+156,Suzhou Zhongjiemai Panel Industry Technology Company Limited,1,23,public_apple
+157,Synaptics Incorporated,0,23,public_apple
+158,Taiwan Hodaka Technology Company Limited,1,23,public_apple
+159,Taiwan Semiconductor Manufacturing Company Limited,1,23,public_apple
+160,Taiwan Surface Mounting Technology Corporation,1,23,public_apple
+161,Taiyo Yuden Company Limited,1,23,public_apple
+162,Tata Electronics,1,23,public_apple
+163,TDK Corporation,1,24,public_apple
+164,Texas Instruments Incorporated,1,24,public_apple
+165,Tongda Group Holdings Limited,1,24,public_apple
+166,"Toyoda Gosei Co., Limited",1,24,public_apple
+167,TPK Holding Company Limited,1,24,public_apple
+168,Trinseo S.A.,1,24,public_apple
+169,Tripod Technology Corporation,1,24,public_apple
+170,Tsujiden Company Limited,1,24,public_apple
+171,TXC Corporation,1,25,public_apple
+172,Unimicron Technology Corporation,1,25,public_apple
+173,Unisteel Technology Limited (SFS Group),1,25,public_apple
+174,Unitech Printed Circuit Board Corporation,1,25,public_apple
+175,United Test and Assembly Center Limited,1,25,public_apple
+176,VARTA Microbattery GmbH,1,25,public_apple
+177,Viavi Solutions Incorporated,1,25,public_apple
+178,Western Digital Corporation,1,25,public_apple
+179,Winbond Electronics Corporation,1,25,public_apple
+180,"Wingtech Technology Co., Ltd.",1,25,public_apple
+181,Wistron Corporation,1,25,public_apple
+182,Yageo Corporation,1,26,public_apple
+183,Young Poong Corporation,1,26,public_apple
+184,"Zhejiang Tony Electronic Co., Ltd.",1,26,public_apple
+185,Zhen Ding Technology Holding Limited,1,26,public_apple
+186,Zhenghe Group,1,26,public_apple
+187,"Zhuhai CosMX Battery Co., Ltd.",1,26,public_apple

@@ -1,0 +1,19 @@
+﻿component_category,component_id,component_subcategory,strategic_importance_score,criticality_class,on_hand_units,inventory_value,weighted_days_of_supply,excess_warehouse_count,shortage_risk_warehouse_count,working_capital_rank
+Displays,CMP006,OLED display,5,Critical,2024784,128186354.34,36.4,0,0,1
+Imaging,CMP008,Camera module,5,Critical,2517233,110561281.33,31.0,0,2,2
+Semiconductors,CMP001,System-on-chip,5,Critical,717008,83682649.0,16.0,0,4,3
+Semiconductors,CMP002,NAND flash,5,Critical,3040448,83313666.05,42.2,1,1,4
+Semiconductors,CMP005,RF front-end,5,Critical,2424604,83312114.46,33.3,0,3,5
+Semiconductors,CMP003,DRAM,5,Critical,2505944,79080954.33,32.6,0,0,6
+Displays,CMP007,Touch sensor assembly,4,High,3605632,63937093.45,64.1,1,0,7
+Mechanical,CMP014,Precision enclosure,4,High,2077890,63844356.57,33.6,0,0,8
+Materials,CMP016,Cover glass,4,High,2831960,62397769.67,41.7,0,0,9
+Audio,CMP013,Acoustic module,4,High,4137641,57866092.19,52.2,1,0,10
+Semiconductors,CMP004,Power management IC,4,High,5143955,49326759.86,42.7,0,1,11
+Interconnect,CMP011,PCB and flexible circuit,4,High,4405863,39077385.97,39.5,0,0,12
+Interconnect,CMP012,Connectors,3,Medium,14943799,37495276.81,63.6,1,0,13
+Imaging,CMP009,Optical lens,4,High,3230428,36420452.86,32.4,0,1,14
+Electromechanical,CMP018,Haptics and micro-motors,4,High,3274528,27788161.93,46.6,0,0,15
+Energy Storage,CMP010,Battery cell,5,Critical,1197945,22124410.82,22.6,0,3,16
+Packaging,CMP017,Printed packaging,1,Low,4104398,13758917.31,61.5,0,0,17
+Materials,CMP015,Adhesives and protective films,2,Low,11196551,13182245.71,46.2,0,0,18

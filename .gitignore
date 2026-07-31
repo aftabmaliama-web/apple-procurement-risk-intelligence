@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+node_modules/
+tmp/
+*.inspect.ndjson
+.DS_Store
+Thumbs.db
+
+# Local intake copies; canonical public-source copies live in data/raw_public/.
+/Apple_*.pdf
+/SOURCE_NOTES.txt
+
+# Build brief is local project context, not part of the portfolio deliverable.
+/PROJECT_*.md

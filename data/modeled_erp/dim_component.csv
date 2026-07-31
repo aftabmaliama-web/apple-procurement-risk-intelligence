@@ -1,0 +1,19 @@
+﻿component_id,component_category,component_subcategory,strategic_importance_score,criticality_class,annual_demand_units,modeled_flag
+CMP001,Semiconductors,System-on-chip,5,Critical,24000000,1
+CMP002,Semiconductors,NAND flash,5,Critical,30000000,1
+CMP003,Semiconductors,DRAM,5,Critical,30000000,1
+CMP004,Semiconductors,Power management IC,4,High,48000000,1
+CMP005,Semiconductors,RF front-end,5,Critical,36000000,1
+CMP006,Displays,OLED display,5,Critical,21000000,1
+CMP007,Displays,Touch sensor assembly,4,High,22000000,1
+CMP008,Imaging,Camera module,5,Critical,35000000,1
+CMP009,Imaging,Optical lens,4,High,40000000,1
+CMP010,Energy Storage,Battery cell,5,Critical,24000000,1
+CMP011,Interconnect,PCB and flexible circuit,4,High,42000000,1
+CMP012,Interconnect,Connectors,3,Medium,90000000,1
+CMP013,Audio,Acoustic module,4,High,34000000,1
+CMP014,Mechanical,Precision enclosure,4,High,23000000,1
+CMP015,Materials,Adhesives and protective films,2,Low,90000000,1
+CMP016,Materials,Cover glass,4,High,25000000,1
+CMP017,Packaging,Printed packaging,1,Low,28000000,1
+CMP018,Electromechanical,Haptics and micro-motors,4,High,26000000,1

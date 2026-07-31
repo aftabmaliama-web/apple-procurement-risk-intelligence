@@ -1,0 +1,29 @@
+﻿country_id,country_name,macro_region,public_supplier_count,public_location_count,share_of_public_suppliers
+4,China mainland,East Asia,157,285,0.8396
+24,Taiwan,East Asia,48,48,0.2567
+14,Japan,East Asia,42,108,0.2246
+28,Vietnam,Southeast Asia,35,38,0.1872
+23,South Korea,East Asia,33,54,0.1765
+27,United States,North America,26,62,0.139
+25,Thailand,Southeast Asia,24,38,0.1283
+22,Singapore,Southeast Asia,23,23,0.123
+15,Malaysia,Southeast Asia,19,29,0.1016
+20,Philippines,Southeast Asia,17,23,0.0909
+9,India,South Asia,14,14,0.0749
+8,Germany,Europe,9,11,0.0481
+12,Israel,West Asia,3,3,0.016
+17,Mexico,North America,3,4,0.016
+1,Austria,Europe,2,2,0.0107
+7,France,Europe,2,4,0.0107
+26,United Kingdom,Europe,2,2,0.0107
+2,Belgium,Europe,1,1,0.0053
+3,Cambodia,Southeast Asia,1,1,0.0053
+5,Costa Rica,North America,1,1,0.0053
+6,Czech Republic,Europe,1,1,0.0053
+10,Indonesia,Southeast Asia,1,1,0.0053
+11,Ireland,Europe,1,2,0.0053
+13,Italy,Europe,1,2,0.0053
+16,Malta,Europe,1,1,0.0053
+18,Morocco,Africa,1,1,0.0053
+19,Netherlands,Europe,1,1,0.0053
+21,Portugal,Europe,1,1,0.0053

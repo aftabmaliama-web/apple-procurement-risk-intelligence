@@ -1,0 +1,13 @@
+﻿table_name,row_count
+dim_supplier,187
+dim_country,28
+dim_supplier_location,761
+dim_component,18
+dim_warehouse,6
+bridge_supplier_component,46
+dim_contract,46
+fact_purchase_order,1884
+fact_po_line,1884
+fact_invoice,1879
+fact_inventory_snapshot,1296
+fact_supplier_quality,164

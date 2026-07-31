@@ -1,0 +1,12 @@
+﻿assumption,value_or_rule,rationale,classification
+Random seed,20260726,Reproducibility,Modeled
+Scenario period,2024-10 through 2025-09,Twelve monthly periods,Modeled
+Components,18,Representative procurement categories; not disclosed Apple BOMs,Modeled
+Supplier-component mappings,"Curated name-keyword pools, then fixed-seed selection",Plausible scenario only; not factual Apple sourcing relationships,Modeled
+Supplier shares,One to four suppliers per component; normalized to 100%,Creates sole/dual/multi-source variation,Modeled
+Contract costs,Category base cost x independent supplier and contract noise,No Apple unit-price data used,Modeled
+PO volume,6-10 orders per component per month,Quantity scales to modeled annual demand,Modeled
+Delivery dates,Category lead-time baseline plus supplier and random variation,"Received, open, and cancelled statuses",Modeled
+Invoices,One per received PO plus ~1.4% intentionally flagged duplicates,Supports data-quality demonstration,Modeled
+Inventory,Six modeled warehouses; criticality-based target DOS plus noise/outliers,"Diagnostic, not optimization",Modeled
+External country risk,Not used,Avoids unnecessary third-party risk scoring,Method

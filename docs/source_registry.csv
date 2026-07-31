@@ -1,0 +1,77 @@
+﻿table_name,field_name,source_class,source_reference,description
+dim_supplier,supplier_id,derived,https://www.supplychainreports.apple/files/doc_downloads/2024/04/Apple-Supplier-List.pdf,Derived key or metadata field.
+dim_supplier,supplier_name,public_apple,https://www.supplychainreports.apple/files/doc_downloads/2024/04/Apple-Supplier-List.pdf,Supplier name as published by Apple.
+dim_supplier,clean_energy_program_flag,public_apple,https://www.supplychainreports.apple/files/doc_downloads/2024/04/Apple-Supplier-List.pdf,Apple clean-energy program designation from the FY2023 list icon.
+dim_supplier,source_page,derived,https://www.supplychainreports.apple/files/doc_downloads/2024/04/Apple-Supplier-List.pdf,PDF page from which the row was extracted.
+dim_supplier,source_type,derived,https://www.supplychainreports.apple/files/doc_downloads/2024/04/Apple-Supplier-List.pdf,Metadata classification used to separate public and modeled data.
+dim_country,country_id,derived,https://www.supplychainreports.apple/files/doc_downloads/2024/04/Apple-Supplier-List.pdf,Derived key or metadata field.
+dim_country,country_name,public_apple,https://www.supplychainreports.apple/files/doc_downloads/2024/04/Apple-Supplier-List.pdf,Manufacturing country/territory label as published by Apple.
+dim_country,macro_region,derived,https://www.supplychainreports.apple/files/doc_downloads/2024/04/Apple-Supplier-List.pdf,Analyst-assigned grouping of published country labels.
+dim_country,source_type,derived,https://www.supplychainreports.apple/files/doc_downloads/2024/04/Apple-Supplier-List.pdf,Metadata classification used to separate public and modeled data.
+dim_supplier_location,supplier_location_id,derived,https://www.supplychainreports.apple/files/doc_downloads/2024/04/Apple-Supplier-List.pdf,Derived key or metadata field.
+dim_supplier_location,supplier_id,derived,https://www.supplychainreports.apple/files/doc_downloads/2024/04/Apple-Supplier-List.pdf,Derived key or metadata field.
+dim_supplier_location,country_id,derived,https://www.supplychainreports.apple/files/doc_downloads/2024/04/Apple-Supplier-List.pdf,Derived key or metadata field.
+dim_supplier_location,state_province_region,public_apple,https://www.supplychainreports.apple/files/doc_downloads/2024/04/Apple-Supplier-List.pdf,"Published manufacturing state, province, or region token."
+dim_supplier_location,source_country_label,public_apple,https://www.supplychainreports.apple/files/doc_downloads/2024/04/Apple-Supplier-List.pdf,Country label exactly as published by Apple before analytical normalization.
+dim_supplier_location,manufacturing_region,derived,https://www.supplychainreports.apple/files/doc_downloads/2024/04/Apple-Supplier-List.pdf,Analyst-assigned macro region for the published location.
+dim_supplier_location,source_page,derived,https://www.supplychainreports.apple/files/doc_downloads/2024/04/Apple-Supplier-List.pdf,PDF page from which the row was extracted.
+dim_supplier_location,source_type,derived,https://www.supplychainreports.apple/files/doc_downloads/2024/04/Apple-Supplier-List.pdf,Metadata classification used to separate public and modeled data.
+dim_component,component_id,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+dim_component,component_category,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+dim_component,component_subcategory,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+dim_component,strategic_importance_score,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+dim_component,criticality_class,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+dim_component,annual_demand_units,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+dim_component,modeled_flag,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Always 1 for scenario/model records; not Apple internal data.
+dim_warehouse,warehouse_id,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+dim_warehouse,country,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+dim_warehouse,region,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+dim_warehouse,modeled_flag,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Always 1 for scenario/model records; not Apple internal data.
+bridge_supplier_component,supplier_id,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+bridge_supplier_component,component_id,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+bridge_supplier_component,supplier_share,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+bridge_supplier_component,scenario_country_id,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+bridge_supplier_component,modeled_flag,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Always 1 for scenario/model records; not Apple internal data.
+dim_contract,contract_id,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+dim_contract,supplier_id,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+dim_contract,component_id,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+dim_contract,contract_start,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+dim_contract,contract_end,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+dim_contract,contracted_unit_cost,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+dim_contract,modeled_flag,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Always 1 for scenario/model records; not Apple internal data.
+fact_purchase_order,po_id,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_purchase_order,supplier_id,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_purchase_order,order_date,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_purchase_order,expected_delivery_date,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_purchase_order,actual_delivery_date,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_purchase_order,po_status,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_purchase_order,modeled_flag,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Always 1 for scenario/model records; not Apple internal data.
+fact_po_line,po_line_id,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_po_line,po_id,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_po_line,component_id,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_po_line,ordered_quantity,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_po_line,received_quantity,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_po_line,unit_price,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_po_line,contracted_unit_cost,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_po_line,modeled_flag,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Always 1 for scenario/model records; not Apple internal data.
+fact_invoice,invoice_id,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_invoice,po_id,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_invoice,supplier_id,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_invoice,invoice_date,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_invoice,invoice_amount,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_invoice,payment_status,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_invoice,duplicate_invoice_flag,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_invoice,modeled_flag,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Always 1 for scenario/model records; not Apple internal data.
+fact_inventory_snapshot,snapshot_date,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_inventory_snapshot,warehouse_id,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_inventory_snapshot,component_id,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_inventory_snapshot,on_hand_units,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_inventory_snapshot,inventory_value,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_inventory_snapshot,days_of_supply,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_inventory_snapshot,modeled_flag,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Always 1 for scenario/model records; not Apple internal data.
+fact_supplier_quality,supplier_id,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_supplier_quality,period,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_supplier_quality,defect_rate,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_supplier_quality,rejection_rate,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_supplier_quality,fill_rate,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Modeled procurement scenario field.
+fact_supplier_quality,modeled_flag,modeled,src/data_preparation/build_project.py; fixed seed 20260726,Always 1 for scenario/model records; not Apple internal data.

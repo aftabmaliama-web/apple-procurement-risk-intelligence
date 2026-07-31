@@ -1,0 +1,54 @@
+﻿action_rank,action_type,entity_id,entity_name,action_title,action_rationale,diagnostic_value,priority_score,modeled_flag
+1,Cost / PPV,127,Samsung Electronics Company Limited - Semiconductors,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $132,885,951; PPV 4.9%",132885951.35,100.0,1
+2,Inventory,CMP001,System-on-chip,Add targeted inventory protection,"Inventory $83,682,649; weighted DOS 16.0; shortage sites 4; excess sites 0",83682649.0,100.0,1
+3,Concentration,CMP001,System-on-chip,Diversify modeled supply for System-on-chip,Strategic importance 5/5; supplier HHI 10000.0; Sole source,10000.0,100.0,1
+4,Cost / PPV,146,STMicroelectronics N.V. - Semiconductors,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $32,617,024; PPV 4.2%",32617024.11,90.5,1
+5,Inventory,CMP005,RF front-end,Add targeted inventory protection,"Inventory $83,312,114; weighted DOS 33.3; shortage sites 3; excess sites 0",83312114.46,90.0,1
+6,Inventory,CMP010,Battery cell,Add targeted inventory protection,"Inventory $22,124,411; weighted DOS 22.6; shortage sites 3; excess sites 0",22124410.82,90.0,1
+7,Cost / PPV,132,Sharp Corporation - Displays,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $29,457,302; PPV 4.7%",29457302.43,87.2,1
+8,Inventory,CMP008,Camera module,Add targeted inventory protection,"Inventory $110,561,281; weighted DOS 31.0; shortage sites 2; excess sites 0",110561281.33,80.0,1
+9,Inventory,CMP002,NAND flash,Add targeted inventory protection,"Inventory $83,313,666; weighted DOS 42.2; shortage sites 1; excess sites 1",83313666.05,75.0,1
+10,Cost / PPV,34,Corning Incorporated - Materials,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $18,345,753; PPV 4.8%",18345752.69,65.7,1
+11,Inventory,CMP004,Power management IC,Add targeted inventory protection,"Inventory $49,326,760; weighted DOS 42.7; shortage sites 1; excess sites 0",49326759.86,58.0,1
+12,Inventory,CMP009,Optical lens,Add targeted inventory protection,"Inventory $36,420,453; weighted DOS 32.4; shortage sites 1; excess sites 0",36420452.86,58.0,1
+13,Concentration,CMP008,Camera module,Diversify modeled supply for Camera module,Strategic importance 5/5; supplier HHI 5600.0; Dual source,5599.6,56.0,1
+14,Concentration,CMP003,DRAM,Diversify modeled supply for DRAM,Strategic importance 5/5; supplier HHI 5561.0; Dual source,5561.2,55.6,1
+15,Concentration,CMP005,RF front-end,Diversify modeled supply for RF front-end,Strategic importance 5/5; supplier HHI 5560.0; Dual source,5559.6,55.6,1
+16,Inventory,CMP007,Touch sensor assembly,Reduce modeled excess working capital,"Inventory $63,937,093; weighted DOS 64.1; shortage sites 0; excess sites 1",63937093.45,53.0,1
+17,Inventory,CMP013,Acoustic module,Reduce modeled excess working capital,"Inventory $57,866,092; weighted DOS 52.2; shortage sites 0; excess sites 1",57866092.19,53.0,1
+18,Concentration,CMP002,NAND flash,Diversify modeled supply for NAND flash,Strategic importance 5/5; supplier HHI 5273.0; Dual source,5273.0,52.7,1
+19,Concentration,CMP006,OLED display,Diversify modeled supply for OLED display,Strategic importance 5/5; supplier HHI 5257.0; Dual source,5257.2,52.6,1
+20,Concentration,CMP010,Battery cell,Diversify modeled supply for Battery cell,Strategic importance 5/5; supplier HHI 5204.0; Dual source,5204.2,52.0,1
+21,Cost / PPV,17,Biel Crystal Manufactory Limited - Mechanical,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $13,610,339; PPV 3.4%",13610339.13,47.9,1
+22,Concentration,CMP018,Haptics and micro-motors,Diversify modeled supply for Haptics and micro-motors,Strategic importance 4/5; supplier HHI 5981.0; Dual source,5981.2,47.8,1
+23,Concentration,CMP016,Cover glass,Diversify modeled supply for Cover glass,Strategic importance 4/5; supplier HHI 5844.0; Dual source,5844.1,46.8,1
+24,Concentration,CMP013,Acoustic module,Diversify modeled supply for Acoustic module,Strategic importance 4/5; supplier HHI 5500.0; Dual source,5500.2,44.0,1
+25,Inventory,CMP012,Connectors,Reduce modeled excess working capital,"Inventory $37,495,277; weighted DOS 63.6; shortage sites 0; excess sites 1",37495276.81,41.0,1
+26,Concentration,CMP014,Precision enclosure,Diversify modeled supply for Precision enclosure,Strategic importance 4/5; supplier HHI 4167.0; Multi source,4167.2,33.3,1
+27,Concentration,CMP011,PCB and flexible circuit,Diversify modeled supply for PCB and flexible circuit,Strategic importance 4/5; supplier HHI 4137.0; Multi source,4136.6,33.1,1
+28,Cost / PPV,42,Diodes Incorporated - Semiconductors,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $3,995,302; PPV 4.0%",3995301.67,32.1,1
+29,Cost / PPV,55,"Henkel AG & Company, KGaA - Materials",Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $880,626; PPV 5.0%",880626.26,32.0,1
+30,Cost / PPV,134,Shenzhen Desay Battery Technology Company Limited - Energy Storage,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $5,462,737; PPV 3.5%",5462737.3,31.7,1
+31,Cost / PPV,76,Knowles Corporation - Audio,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $7,353,583; PPV 2.6%",7353583.03,30.4,1
+32,Cost / PPV,53,Golden Arrow Printing Company Limited - Packaging,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $1,996,755; PPV 4.3%",1996754.59,29.7,1
+33,Cost / PPV,169,Tripod Technology Corporation - Interconnect,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $2,169,899; PPV 3.9%",2169899.36,27.5,1
+34,Cost / PPV,2,AAC Acoustic Technologies Holdings Incorporated - Audio,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $4,892,119; PPV 2.9%",4892118.55,26.9,1
+35,Cost / PPV,49,Genius Electronic Optical Company Limited - Imaging,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $10,778,301; PPV 0.9%",10778301.41,26.8,1
+36,Cost / PPV,33,Compeq Manufacturing Company Limited - Interconnect,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $4,230,817; PPV 2.9%",4230816.93,26.2,1
+37,Cost / PPV,178,Western Digital Corporation - Semiconductors,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $10,172,130; PPV 0.9%",10172130.41,25.9,1
+38,Cost / PPV,95,Molex Incorporated - Interconnect,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $1,205,986; PPV 3.9%",1205985.57,25.8,1
+39,Cost / PPV,32,Compal Electronics Incorporated - Mechanical,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $4,742,011; PPV 2.3%",4742011.48,23.2,1
+40,Cost / PPV,66,Japan Aviation Electronics Industry Limited - Interconnect,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $1,647,295; PPV 2.6%",1647295.22,18.7,1
+41,Cost / PPV,102,Nitto Denko Corporation - Materials,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $600,130; PPV 2.8%",600129.8,18.0,1
+42,Cost / PPV,98,Nan Ya PCB Corporation - Interconnect,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $3,118,990; PPV 2.0%",3118990.16,18.0,1
+43,Cost / PPV,57,Hirose Electric Company Limited - Interconnect,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $952,016; PPV 2.3%",952016.11,15.8,1
+44,Cost / PPV,22,BYD Company Limited - Mechanical,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $1,761,817; PPV 1.9%",1761816.7,15.0,1
+45,Cost / PPV,142,SK hynix Incorporated - Semiconductors,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $2,726,945; PPV 1.0%",2726944.78,11.5,1
+46,Cost / PPV,151,"Sunny Optical Technology Co., Ltd. - Imaging",Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $1,861,543; PPV 1.3%",1861543.12,11.3,1
+47,Cost / PPV,82,LG Display Company Limited - Displays,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $1,730,118; PPV 1.2%",1730118.18,10.6,1
+48,Cost / PPV,1,3M - Materials,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $505,943; PPV 1.1%",505942.55,7.5,1
+49,Cost / PPV,41,Dexerials Corporation - Materials,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $154,961; PPV 0.9%",154961.16,5.7,1
+50,Cost / PPV,7,Alps Alpine Company Limited - Electromechanical,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $241,426; PPV 0.4%",241426.06,2.8,1
+51,Cost / PPV,93,Micron Technology Incorporated - Semiconductors,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $385,523; PPV 0.1%",385523.2,1.5,1
+52,Cost / PPV,36,Cowell E Holdings Incorporated - Imaging,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $386,601; PPV 0.1%",386600.66,1.3,1
+53,Cost / PPV,163,TDK Corporation - Electromechanical,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $204,246; PPV 0.1%",204245.7,1.2,1

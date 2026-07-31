@@ -1,0 +1,37 @@
+﻿component_id,component_category,component_subcategory,scenario_country,macro_region,scenario_component_share
+CMP001,Semiconductors,System-on-chip,United States,North America,1.0
+CMP002,Semiconductors,NAND flash,Malaysia,Southeast Asia,0.6168
+CMP002,Semiconductors,NAND flash,Japan,East Asia,0.3832
+CMP003,Semiconductors,DRAM,China mainland,East Asia,0.6675
+CMP003,Semiconductors,DRAM,South Korea,East Asia,0.3325
+CMP004,Semiconductors,Power management IC,China mainland,East Asia,0.502
+CMP004,Semiconductors,Power management IC,United Kingdom,Europe,0.3337
+CMP004,Semiconductors,Power management IC,Japan,East Asia,0.1643
+CMP005,Semiconductors,RF front-end,Philippines,Southeast Asia,0.6673
+CMP005,Semiconductors,RF front-end,China mainland,East Asia,0.3327
+CMP006,Displays,OLED display,China mainland,East Asia,1.0
+CMP007,Displays,Touch sensor assembly,South Korea,East Asia,0.3543
+CMP007,Displays,Touch sensor assembly,China mainland,East Asia,0.3417
+CMP007,Displays,Touch sensor assembly,Japan,East Asia,0.3041
+CMP008,Imaging,Camera module,Taiwan,East Asia,0.6731
+CMP008,Imaging,Camera module,China mainland,East Asia,0.3269
+CMP009,Imaging,Optical lens,China mainland,East Asia,1.0
+CMP010,Energy Storage,Battery cell,China mainland,East Asia,0.601
+CMP010,Energy Storage,Battery cell,Vietnam,Southeast Asia,0.399
+CMP011,Interconnect,PCB and flexible circuit,Taiwan,East Asia,0.5271
+CMP011,Interconnect,PCB and flexible circuit,China mainland,East Asia,0.4729
+CMP012,Interconnect,Connectors,Japan,East Asia,0.5586
+CMP012,Interconnect,Connectors,India,South Asia,0.325
+CMP012,Interconnect,Connectors,Vietnam,Southeast Asia,0.1163
+CMP013,Audio,Acoustic module,China mainland,East Asia,1.0
+CMP014,Mechanical,Precision enclosure,China mainland,East Asia,0.8132
+CMP014,Mechanical,Precision enclosure,Vietnam,Southeast Asia,0.1868
+CMP015,Materials,Adhesives and protective films,South Korea,East Asia,0.5311
+CMP015,Materials,Adhesives and protective films,China mainland,East Asia,0.2394
+CMP015,Materials,Adhesives and protective films,Japan,East Asia,0.2295
+CMP016,Materials,Cover glass,United States,North America,0.7054
+CMP016,Materials,Cover glass,Japan,East Asia,0.2946
+CMP017,Packaging,Printed packaging,China mainland,East Asia,0.9266
+CMP017,Packaging,Printed packaging,United States,North America,0.0734
+CMP018,Electromechanical,Haptics and micro-motors,Germany,Europe,0.7215
+CMP018,Electromechanical,Haptics and micro-motors,Malaysia,Southeast Asia,0.2785

@@ -1,0 +1,7 @@
+﻿warehouse_id,country,region,modeled_flag
+WH001,United States,Americas,1
+WH002,Netherlands,Europe,1
+WH003,Singapore,Southeast Asia,1
+WH004,China mainland,East Asia,1
+WH005,India,South Asia,1
+WH006,Japan,East Asia,1

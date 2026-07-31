@@ -1,0 +1,109 @@
+﻿snapshot_date,warehouse_id,warehouse_country,warehouse_region,component_id,component_category,component_subcategory,strategic_importance_score,criticality_class,on_hand_units,inventory_value,days_of_supply,inventory_status,modeled_flag
+2025-09-30,WH001,United States,Americas,CMP001,Semiconductors,System-on-chip,5,Critical,63123,7367142.14,4.0,Shortage risk,1
+2025-09-30,WH001,United States,Americas,CMP002,Semiconductors,NAND flash,5,Critical,581020,15920978.17,29.4,Within band,1
+2025-09-30,WH001,United States,Americas,CMP003,Semiconductors,DRAM,5,Critical,511319,16135873.14,25.9,Within band,1
+2025-09-30,WH001,United States,Americas,CMP004,Semiconductors,Power management IC,4,High,1273695,12213801.91,40.4,Within band,1
+2025-09-30,WH001,United States,Americas,CMP005,Semiconductors,RF front-end,5,Critical,253242,8701679.32,10.7,Shortage risk,1
+2025-09-30,WH001,United States,Americas,CMP006,Displays,OLED display,5,Critical,386440,24464997.14,28.0,Within band,1
+2025-09-30,WH001,United States,Americas,CMP007,Displays,Touch sensor assembly,4,High,1257770,22303484.66,87.0,Excess,1
+2025-09-30,WH001,United States,Americas,CMP008,Imaging,Camera module,5,Critical,247390,10865802.01,10.8,Shortage risk,1
+2025-09-30,WH001,United States,Americas,CMP009,Imaging,Optical lens,4,High,441187,4974025.22,16.8,Shortage risk,1
+2025-09-30,WH001,United States,Americas,CMP010,Energy Storage,Battery cell,5,Critical,194769,3597117.87,12.3,Shortage risk,1
+2025-09-30,WH001,United States,Americas,CMP011,Interconnect,PCB and flexible circuit,4,High,891440,7906542.93,32.3,Within band,1
+2025-09-30,WH001,United States,Americas,CMP012,Interconnect,Connectors,3,Medium,3050638,7654313.09,51.5,Within band,1
+2025-09-30,WH001,United States,Americas,CMP013,Audio,Acoustic module,4,High,842303,11779848.24,37.7,Within band,1
+2025-09-30,WH001,United States,Americas,CMP014,Mechanical,Precision enclosure,4,High,488300,15003296.28,32.3,Within band,1
+2025-09-30,WH001,United States,Americas,CMP015,Materials,Adhesives and protective films,2,Low,2236431,2633059.32,37.8,Within band,1
+2025-09-30,WH001,United States,Americas,CMP016,Materials,Cover glass,4,High,675835,14890957.73,41.1,Within band,1
+2025-09-30,WH001,United States,Americas,CMP017,Packaging,Printed packaging,1,Low,332867,1115849.27,18.1,Within band,1
+2025-09-30,WH001,United States,Americas,CMP018,Electromechanical,Haptics and micro-motors,4,High,653073,5542080.65,38.2,Within band,1
+2025-09-30,WH002,Netherlands,Europe,CMP001,Semiconductors,System-on-chip,5,Critical,218608,25513936.43,23.8,Within band,1
+2025-09-30,WH002,Netherlands,Europe,CMP002,Semiconductors,NAND flash,5,Critical,595008,16304274.18,51.7,Within band,1
+2025-09-30,WH002,Netherlands,Europe,CMP003,Semiconductors,DRAM,5,Critical,263756,8323440.66,22.9,Within band,1
+2025-09-30,WH002,Netherlands,Europe,CMP004,Semiconductors,Power management IC,4,High,832314,7981281.48,45.2,Within band,1
+2025-09-30,WH002,Netherlands,Europe,CMP005,Semiconductors,RF front-end,5,Critical,288632,9917719.44,20.9,Within band,1
+2025-09-30,WH002,Netherlands,Europe,CMP006,Displays,OLED display,5,Critical,324729,20558156.65,40.3,Within band,1
+2025-09-30,WH002,Netherlands,Europe,CMP007,Displays,Touch sensor assembly,4,High,475147,8425573.7,56.3,Within band,1
+2025-09-30,WH002,Netherlands,Europe,CMP008,Imaging,Camera module,5,Critical,510090,22404046.03,38.0,Within band,1
+2025-09-30,WH002,Netherlands,Europe,CMP009,Imaging,Optical lens,4,High,627006,7068983.57,40.9,Within band,1
+2025-09-30,WH002,Netherlands,Europe,CMP010,Energy Storage,Battery cell,5,Critical,191590,3538406.08,20.8,Within band,1
+2025-09-30,WH002,Netherlands,Europe,CMP011,Interconnect,PCB and flexible circuit,4,High,632149,5606785.88,39.2,Within band,1
+2025-09-30,WH002,Netherlands,Europe,CMP012,Interconnect,Connectors,3,Medium,1870122,4692296.92,54.2,Within band,1
+2025-09-30,WH002,Netherlands,Europe,CMP013,Audio,Acoustic module,4,High,681717,9534007.12,52.3,Within band,1
+2025-09-30,WH002,Netherlands,Europe,CMP014,Mechanical,Precision enclosure,4,High,243308,7475777.21,27.6,Within band,1
+2025-09-30,WH002,Netherlands,Europe,CMP015,Materials,Adhesives and protective films,2,Low,1637899,1928378.4,47.5,Within band,1
+2025-09-30,WH002,Netherlands,Europe,CMP016,Materials,Cover glass,4,High,427057,9409527.08,44.5,Within band,1
+2025-09-30,WH002,Netherlands,Europe,CMP017,Packaging,Printed packaging,1,Low,718895,2409906.85,66.9,Within band,1
+2025-09-30,WH002,Netherlands,Europe,CMP018,Electromechanical,Haptics and micro-motors,4,High,455822,3868177.51,45.7,Within band,1
+2025-09-30,WH003,Singapore,Southeast Asia,CMP001,Semiconductors,System-on-chip,5,Critical,150819,17602221.23,12.1,Shortage risk,1
+2025-09-30,WH003,Singapore,Southeast Asia,CMP002,Semiconductors,NAND flash,5,Critical,644077,17648851.78,41.2,Within band,1
+2025-09-30,WH003,Singapore,Southeast Asia,CMP003,Semiconductors,DRAM,5,Critical,421398,13298204.59,27.0,Within band,1
+2025-09-30,WH003,Singapore,Southeast Asia,CMP004,Semiconductors,Power management IC,4,High,412547,3956023.49,16.5,Shortage risk,1
+2025-09-30,WH003,Singapore,Southeast Asia,CMP005,Semiconductors,RF front-end,5,Critical,904485,31079119.66,48.3,Within band,1
+2025-09-30,WH003,Singapore,Southeast Asia,CMP006,Displays,OLED display,5,Critical,371348,23509542.9,34.0,Within band,1
+2025-09-30,WH003,Singapore,Southeast Asia,CMP007,Displays,Touch sensor assembly,4,High,534204,9472805.62,46.6,Within band,1
+2025-09-30,WH003,Singapore,Southeast Asia,CMP008,Imaging,Camera module,5,Critical,549295,24125998.28,30.1,Within band,1
+2025-09-30,WH003,Singapore,Southeast Asia,CMP009,Imaging,Optical lens,4,High,637960,7192481.03,30.6,Within band,1
+2025-09-30,WH003,Singapore,Southeast Asia,CMP010,Energy Storage,Battery cell,5,Critical,353493,6528533.74,28.3,Within band,1
+2025-09-30,WH003,Singapore,Southeast Asia,CMP011,Interconnect,PCB and flexible circuit,4,High,675171,5988365.45,30.9,Within band,1
+2025-09-30,WH003,Singapore,Southeast Asia,CMP012,Interconnect,Connectors,3,Medium,2633870,6608606.33,56.2,Within band,1
+2025-09-30,WH003,Singapore,Southeast Asia,CMP013,Audio,Acoustic module,4,High,601030,8405576.36,34.0,Within band,1
+2025-09-30,WH003,Singapore,Southeast Asia,CMP014,Mechanical,Precision enclosure,4,High,376253,11560588.24,31.4,Within band,1
+2025-09-30,WH003,Singapore,Southeast Asia,CMP015,Materials,Adhesives and protective films,2,Low,2208468,2600137.11,47.1,Within band,1
+2025-09-30,WH003,Singapore,Southeast Asia,CMP016,Materials,Cover glass,4,High,503638,11096868.57,38.7,Within band,1
+2025-09-30,WH003,Singapore,Southeast Asia,CMP017,Packaging,Printed packaging,1,Low,796165,2668934.25,54.6,Within band,1
+2025-09-30,WH003,Singapore,Southeast Asia,CMP018,Electromechanical,Haptics and micro-motors,4,High,717064,6085118.39,53.0,Within band,1
+2025-09-30,WH004,China mainland,East Asia,CMP001,Semiconductors,System-on-chip,5,Critical,49973,5832393.81,4.0,Shortage risk,1
+2025-09-30,WH004,China mainland,East Asia,CMP002,Semiconductors,NAND flash,5,Critical,232159,6361568.23,14.9,Shortage risk,1
+2025-09-30,WH004,China mainland,East Asia,CMP003,Semiconductors,DRAM,5,Critical,592081,18684507.92,37.9,Within band,1
+2025-09-30,WH004,China mainland,East Asia,CMP004,Semiconductors,Power management IC,4,High,1134839,10882274.6,45.4,Within band,1
+2025-09-30,WH004,China mainland,East Asia,CMP005,Semiconductors,RF front-end,5,Critical,270160,9283000.79,14.4,Shortage risk,1
+2025-09-30,WH004,China mainland,East Asia,CMP006,Displays,OLED display,5,Critical,470652,29796345.71,43.0,Within band,1
+2025-09-30,WH004,China mainland,East Asia,CMP007,Displays,Touch sensor assembly,4,High,633228,11228754.85,55.3,Within band,1
+2025-09-30,WH004,China mainland,East Asia,CMP008,Imaging,Camera module,5,Critical,355522,15615148.8,19.5,Shortage risk,1
+2025-09-30,WH004,China mainland,East Asia,CMP009,Imaging,Optical lens,4,High,532746,6006278.6,25.6,Within band,1
+2025-09-30,WH004,China mainland,East Asia,CMP010,Energy Storage,Battery cell,5,Critical,144831,2674831.1,11.6,Shortage risk,1
+2025-09-30,WH004,China mainland,East Asia,CMP011,Interconnect,PCB and flexible circuit,4,High,881470,7818114.96,40.3,Within band,1
+2025-09-30,WH004,China mainland,East Asia,CMP012,Interconnect,Connectors,3,Medium,3978664,9982810.13,84.9,Excess,1
+2025-09-30,WH004,China mainland,East Asia,CMP013,Audio,Acoustic module,4,High,544703,7617827.17,30.8,Within band,1
+2025-09-30,WH004,China mainland,East Asia,CMP014,Mechanical,Precision enclosure,4,High,351807,10809470.93,29.4,Within band,1
+2025-09-30,WH004,China mainland,East Asia,CMP015,Materials,Adhesives and protective films,2,Low,2120889,2497026.09,45.3,Within band,1
+2025-09-30,WH004,China mainland,East Asia,CMP016,Materials,Cover glass,4,High,468519,10323076.83,36.0,Within band,1
+2025-09-30,WH004,China mainland,East Asia,CMP017,Packaging,Printed packaging,1,Low,944695,3166842.1,64.8,Within band,1
+2025-09-30,WH004,China mainland,East Asia,CMP018,Electromechanical,Haptics and micro-motors,4,High,676874,5744059.7,50.0,Within band,1
+2025-09-30,WH005,India,South Asia,CMP001,Semiconductors,System-on-chip,5,Critical,161621,18862932.37,20.5,Within band,1
+2025-09-30,WH005,India,South Asia,CMP002,Semiconductors,NAND flash,5,Critical,560874,15368942.05,56.9,Excess,1
+2025-09-30,WH005,India,South Asia,CMP003,Semiconductors,DRAM,5,Critical,467493,14752840.68,47.4,Within band,1
+2025-09-30,WH005,India,South Asia,CMP004,Semiconductors,Power management IC,4,High,860909,8255486.59,54.5,Within band,1
+2025-09-30,WH005,India,South Asia,CMP005,Semiconductors,RF front-end,5,Critical,491127,16875674.89,41.5,Within band,1
+2025-09-30,WH005,India,South Asia,CMP006,Displays,OLED display,5,Critical,292235,18501005.17,42.3,Within band,1
+2025-09-30,WH005,India,South Asia,CMP007,Displays,Touch sensor assembly,4,High,403636,7157500.45,55.8,Within band,1
+2025-09-30,WH005,India,South Asia,CMP008,Imaging,Camera module,5,Critical,493105,21658035.08,42.9,Within band,1
+2025-09-30,WH005,India,South Asia,CMP009,Imaging,Optical lens,4,High,584701,6592029.05,44.5,Within band,1
+2025-09-30,WH005,India,South Asia,CMP010,Energy Storage,Battery cell,5,Critical,262270,4843769.31,33.2,Within band,1
+2025-09-30,WH005,India,South Asia,CMP011,Interconnect,PCB and flexible circuit,4,High,616332,5466498.49,44.6,Within band,1
+2025-09-30,WH005,India,South Asia,CMP012,Interconnect,Connectors,3,Medium,2071205,5196831.46,70.0,Within band,1
+2025-09-30,WH005,India,South Asia,CMP013,Audio,Acoustic module,4,High,1022474,14299591.18,91.5,Excess,1
+2025-09-30,WH005,India,South Asia,CMP014,Mechanical,Precision enclosure,4,High,316952,9738531.16,41.9,Within band,1
+2025-09-30,WH005,India,South Asia,CMP015,Materials,Adhesives and protective films,2,Low,1734986,2042683.66,58.6,Within band,1
+2025-09-30,WH005,India,South Asia,CMP016,Materials,Cover glass,4,High,387715,8542688.2,47.2,Within band,1
+2025-09-30,WH005,India,South Asia,CMP017,Packaging,Printed packaging,1,Low,638271,2139636.05,69.3,Within band,1
+2025-09-30,WH005,India,South Asia,CMP018,Electromechanical,Haptics and micro-motors,4,High,368001,3122914.62,43.0,Within band,1
+2025-09-30,WH006,Japan,East Asia,CMP001,Semiconductors,System-on-chip,5,Critical,72864,8504023.02,9.2,Shortage risk,1
+2025-09-30,WH006,Japan,East Asia,CMP002,Semiconductors,NAND flash,5,Critical,427310,11709051.64,43.3,Within band,1
+2025-09-30,WH006,Japan,East Asia,CMP003,Semiconductors,DRAM,5,Critical,249897,7886087.34,25.3,Within band,1
+2025-09-30,WH006,Japan,East Asia,CMP004,Semiconductors,Power management IC,4,High,629651,6037891.79,39.9,Within band,1
+2025-09-30,WH006,Japan,East Asia,CMP005,Semiconductors,RF front-end,5,Critical,216958,7454920.36,18.3,Shortage risk,1
+2025-09-30,WH006,Japan,East Asia,CMP006,Displays,OLED display,5,Critical,179380,11356306.77,26.0,Within band,1
+2025-09-30,WH006,Japan,East Asia,CMP007,Displays,Touch sensor assembly,4,High,301647,5348974.17,41.7,Within band,1
+2025-09-30,WH006,Japan,East Asia,CMP008,Imaging,Camera module,5,Critical,361831,15892251.13,31.4,Within band,1
+2025-09-30,WH006,Japan,East Asia,CMP009,Imaging,Optical lens,4,High,406828,4586655.39,30.9,Within band,1
+2025-09-30,WH006,Japan,East Asia,CMP010,Energy Storage,Battery cell,5,Critical,50992,941752.72,6.5,Shortage risk,1
+2025-09-30,WH006,Japan,East Asia,CMP011,Interconnect,PCB and flexible circuit,4,High,709301,6291078.26,51.4,Within band,1
+2025-09-30,WH006,Japan,East Asia,CMP012,Interconnect,Connectors,3,Medium,1339300,3360418.88,45.3,Within band,1
+2025-09-30,WH006,Japan,East Asia,CMP013,Audio,Acoustic module,4,High,445414,6229242.12,39.9,Within band,1
+2025-09-30,WH006,Japan,East Asia,CMP014,Mechanical,Precision enclosure,4,High,301270,9256692.75,39.8,Within band,1
+2025-09-30,WH006,Japan,East Asia,CMP015,Materials,Adhesives and protective films,2,Low,1257878,1480961.13,42.5,Within band,1
+2025-09-30,WH006,Japan,East Asia,CMP016,Materials,Cover glass,4,High,369196,8134651.26,44.9,Within band,1
+2025-09-30,WH006,Japan,East Asia,CMP017,Packaging,Printed packaging,1,Low,673505,2257748.79,73.2,Within band,1
+2025-09-30,WH006,Japan,East Asia,CMP018,Electromechanical,Haptics and micro-motors,4,High,403694,3425811.06,47.2,Within band,1

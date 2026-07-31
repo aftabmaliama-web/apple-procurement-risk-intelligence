@@ -1,0 +1,29 @@
+﻿country_id,country_name,macro_region,source_type
+1,Austria,Europe,derived
+2,Belgium,Europe,derived
+3,Cambodia,Southeast Asia,derived
+4,China mainland,East Asia,derived
+5,Costa Rica,North America,derived
+6,Czech Republic,Europe,derived
+7,France,Europe,derived
+8,Germany,Europe,derived
+9,India,South Asia,derived
+10,Indonesia,Southeast Asia,derived
+11,Ireland,Europe,derived
+12,Israel,West Asia,derived
+13,Italy,Europe,derived
+14,Japan,East Asia,derived
+15,Malaysia,Southeast Asia,derived
+16,Malta,Europe,derived
+17,Mexico,North America,derived
+18,Morocco,Africa,derived
+19,Netherlands,Europe,derived
+20,Philippines,Southeast Asia,derived
+21,Portugal,Europe,derived
+22,Singapore,Southeast Asia,derived
+23,South Korea,East Asia,derived
+24,Taiwan,East Asia,derived
+25,Thailand,Southeast Asia,derived
+26,United Kingdom,Europe,derived
+27,United States,North America,derived
+28,Vietnam,Southeast Asia,derived

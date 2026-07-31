@@ -1,0 +1,4 @@
+﻿action_rank,action_type,entity_id,entity_name,action_title,action_rationale,diagnostic_value,priority_score,modeled_flag
+1,Cost / PPV,127,Samsung Electronics Company Limited - Semiconductors,Renegotiate unfavorable modeled PPV,"Modeled unfavorable variance $132,885,951; PPV 4.9%",132885951.35,100.0,1
+2,Concentration,CMP001,System-on-chip,Diversify modeled supply for System-on-chip,Strategic importance 5/5; supplier HHI 10000.0; Sole source,10000.0,100.0,1
+3,Inventory,CMP001,System-on-chip,Add targeted inventory protection,"Inventory $83,682,649; weighted DOS 16.0; shortage sites 4; excess sites 0",83682649.0,100.0,1

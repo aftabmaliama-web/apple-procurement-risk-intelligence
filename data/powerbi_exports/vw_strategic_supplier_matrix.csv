@@ -1,0 +1,42 @@
+﻿supplier_id,supplier_name,modeled_spend,strategic_importance_score,supplier_performance_score,supplier_risk_score,maximum_component_share_score,scenario_country_count,strategic_quadrant
+127,Samsung Electronics Company Limited,2875315729.91,100.0,75.2,54.9,100.0,1,Diversify Urgently
+146,STMicroelectronics N.V.,807840161.91,100.0,74.4,47.0,66.7,1,Protect
+34,Corning Incorporated,398077294.08,80.0,77.4,46.2,70.5,1,Protect
+76,Knowles Corporation,287626237.59,80.0,78.6,44.3,65.8,1,Protect
+18,BOE Technology Group Company Limited,847563092.88,98.1,78.4,43.3,61.3,1,Protect
+98,Nan Ya PCB Corporation,162003017.55,80.0,80.5,39.9,52.7,1,Protect
+17,Biel Crystal Manufactory Limited,409688742.7,80.0,82.8,39.5,56.7,1,Protect
+163,TDK Corporation,156380439.13,80.0,90.0,39.0,72.1,1,Protect
+53,Golden Arrow Printing Company Limited,48656246.77,20.0,79.9,38.2,44.7,1,Maintain
+81,LG Energy Solution,268507034.95,100.0,87.2,37.7,60.1,1,Protect
+93,Micron Technology Incorporated,331457220.89,100.0,78.7,37.4,38.3,1,Protect
+32,Compal Electronics Incorporated,212054056.2,80.0,73.9,36.8,24.7,1,Protect
+66,Japan Aviation Electronics Industry Limited,66040540.81,60.0,76.9,36.3,29.9,1,Maintain
+2,AAC Acoustic Technologies Holdings Incorporated,176344566.98,80.0,79.2,36.0,34.2,1,Protect
+134,Shenzhen Desay Battery Technology Company Limited,162877489.15,100.0,82.7,35.4,39.9,1,Protect
+26,Cheng Uei Precision Industry Company Limited (Foxlink),77545520.55,60.0,79.7,35.3,32.5,1,Maintain
+142,SK hynix Incorporated,274042846.44,100.0,80.7,34.9,33.2,1,Protect
+11,Analog Devices Incorporated,213841623.28,80.0,87.9,34.8,50.2,1,Protect
+178,Western Digital Corporation,1106728104.1,100.0,82.6,34.6,66.8,2,Protect
+49,Genius Electronic Optical Company Limited,1235589088.35,97.4,83.1,34.5,67.3,2,Protect
+54,Hama Naka Shoukin Industry Company Limited,24859298.68,20.0,82.1,34.3,34.4,1,Maintain
+151,"Sunny Optical Technology Co., Ltd.",149857874.28,80.0,86.0,33.6,40.8,1,Protect
+37,"Crystal-Optech Co., Ltd.",131098496.19,80.0,80.3,33.4,26.5,1,Protect
+36,Cowell E Holdings Incorporated,433881550.5,100.0,83.6,33.0,32.7,1,Protect
+1,3M,47377170.73,40.0,86.4,32.9,38.8,1,Maintain
+22,BYD Company Limited,93905440.78,80.0,78.0,32.9,18.7,1,Protect
+33,Compeq Manufacturing Company Limited,147475049.1,80.0,84.7,32.8,34.6,1,Protect
+55,"Henkel AG & Company, KGaA",18339215.64,40.0,77.3,32.2,14.3,1,Maintain
+102,Nitto Denko Corporation,22051130.96,40.0,81.3,32.2,23.9,1,Maintain
+7,Alps Alpine Company Limited,62282783.55,80.0,85.1,30.9,27.9,1,Protect
+95,Molex Incorporated,32198853.08,60.0,78.3,30.9,11.6,1,Maintain
+82,LG Display Company Limited,147344279.76,80.0,88.6,30.7,35.4,1,Protect
+41,Dexerials Corporation,17367229.57,40.0,85.4,29.5,23.0,1,Maintain
+4,AGC Incorporated,139930113.57,80.0,88.2,29.4,29.5,1,Protect
+38,CymMetrik Enterprise Company Limited,12899850.27,20.0,81.8,29.3,13.6,1,Maintain
+57,Hirose Electric Company Limited,42077643.22,60.0,87.8,28.8,26.0,1,Maintain
+35,Cosmosupplylab Limited,5697063.09,20.0,80.5,28.5,7.3,1,Maintain
+132,Sharp Corporation,653622097.83,95.1,81.5,28.3,38.7,2,Protect
+42,Diodes Incorporated,103393739.95,80.0,85.0,28.1,16.4,1,Protect
+169,Tripod Technology Corporation,58349569.16,80.0,85.1,27.1,12.7,1,Protect
+61,Infineon Technologies AG,541784066.82,95.2,85.3,24.7,33.4,2,Protect

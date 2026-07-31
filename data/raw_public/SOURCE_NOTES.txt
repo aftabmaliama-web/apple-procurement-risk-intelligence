@@ -1,0 +1,31 @@
+APPLE PROCUREMENT RISK MINI-PROJECT - SOURCE NOTES
+
+This folder contains the official Apple source PDFs selected for the project.
+
+1. Apple_Supplier_List_FY2023.pdf
+   Source: Apple Supply Chain Innovation Reports
+   Purpose: Real supplier master data. Apple states this list represents 98% of direct spend for materials, manufacturing, and assembly of products worldwide for fiscal year 2023.
+   Project use: supplier names, manufacturing locations, country/region exposure, clean-energy supplier flag.
+
+2. Apple_Supply_Chain_2026_Progress_Report.pdf
+   Source: Apple, People and Environment in Our Supply Chain - 2026 Annual Update
+   Purpose: Current supply-chain context, assessment approach, supplier accountability, operational and geographic context.
+   Project use: network-level KPIs, risk framing, due-diligence context, supplier-performance framework.
+
+3. Apple_Conflict_Minerals_Report_2025.pdf
+   Source: Apple / SEC Form SD for calendar year 2025
+   Purpose: Responsible sourcing and conflict-minerals disclosure.
+   Project use: materials-risk context for tin, tantalum, tungsten, gold, and upstream sourcing governance.
+
+4. Apple_Supplier_Code_and_Responsibility_Standards_2025.pdf
+   Source: Apple Supplier Code of Conduct and Supplier Responsibility Standards, Version 5, effective November 11, 2025
+   Purpose: Supplier requirements and compliance framework.
+   Project use: define realistic compliance/risk dimensions and explain procurement governance.
+
+Additional non-PDF source recommended for the project:
+Apple FY2025 Form 10-K, SEC filing dated October 31, 2025.
+https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+Use for company-level disclosures about supplier concentration, single-source dependencies, purchase commitments, and supply-chain risks. Do not treat these company-level disclosures as supplier-level transaction data.
+
+DATA INTEGRITY RULE
+The supplier identities and manufacturing locations come from Apple's published data. Apple does not publish its internal PO, invoice, supplier price, lead-time, defect-rate, or supplier-level spend ledger. Any transactional ERP layer created for the project must therefore be explicitly labeled MODELED / SYNTHETIC and must never be presented as internal Apple data.

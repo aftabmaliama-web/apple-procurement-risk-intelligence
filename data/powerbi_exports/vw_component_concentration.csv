@@ -1,0 +1,19 @@
+﻿component_id,component_category,component_subcategory,strategic_importance_score,criticality_class,supplier_count,source_status,largest_supplier_share,supplier_hhi,scenario_country_count,country_hhi,concentration_risk_tier
+CMP001,Semiconductors,System-on-chip,5,Critical,1,Sole source,1.0,10000.0,1,10000.0,High
+CMP008,Imaging,Camera module,5,Critical,2,Dual source,0.6731,5599.6,2,5599.6,High
+CMP003,Semiconductors,DRAM,5,Critical,2,Dual source,0.6675,5561.2,2,5561.2,High
+CMP005,Semiconductors,RF front-end,5,Critical,2,Dual source,0.6673,5559.6,2,5559.6,High
+CMP002,Semiconductors,NAND flash,5,Critical,2,Dual source,0.6168,5273.0,2,5273.0,High
+CMP006,Displays,OLED display,5,Critical,2,Dual source,0.6134,5257.2,1,10000.0,High
+CMP010,Energy Storage,Battery cell,5,Critical,2,Dual source,0.601,5204.2,2,5204.2,High
+CMP018,Electromechanical,Haptics and micro-motors,4,High,2,Dual source,0.7215,5981.2,2,5981.2,High
+CMP016,Materials,Cover glass,4,High,2,Dual source,0.7054,5844.1,2,5844.1,High
+CMP013,Audio,Acoustic module,4,High,2,Dual source,0.6581,5500.2,1,10000.0,High
+CMP014,Mechanical,Precision enclosure,4,High,3,Multi source,0.5666,4167.2,2,6961.7,Medium
+CMP011,Interconnect,PCB and flexible circuit,4,High,3,Multi source,0.5271,4136.6,2,5014.7,Medium
+CMP004,Semiconductors,Power management IC,4,High,3,Multi source,0.502,3903.6,3,3903.6,Medium
+CMP009,Imaging,Optical lens,4,High,3,Multi source,0.4077,3435.7,1,10000.0,Medium
+CMP007,Displays,Touch sensor assembly,4,High,3,Multi source,0.3543,3347.0,3,3347.0,Medium
+CMP012,Interconnect,Connectors,3,Medium,4,Multi source,0.325,2759.9,3,4312.5,Low
+CMP015,Materials,Adhesives and protective films,2,Low,4,Multi source,0.3884,2812.2,3,3920.3,Low
+CMP017,Packaging,Printed packaging,1,Low,4,Multi source,0.4473,3419.1,2,8640.6,Low

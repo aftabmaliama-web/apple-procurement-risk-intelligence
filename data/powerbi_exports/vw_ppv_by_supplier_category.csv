@@ -1,0 +1,42 @@
+﻿supplier_id,supplier_name,component_category,received_po_count,modeled_actual_spend,total_price_variance,purchase_price_variance_pct,unfavorable_variance_rank
+127,Samsung Electronics Company Limited,Semiconductors,105,2875315729.94,132885951.35,0.0485,1
+146,STMicroelectronics N.V.,Semiconductors,72,807840161.92,32617024.11,0.0421,2
+132,Sharp Corporation,Displays,74,653622097.87,29457302.43,0.0472,3
+34,Corning Incorporated,Materials,79,398077294.05,18345752.69,0.0483,4
+17,Biel Crystal Manufactory Limited,Mechanical,61,409688742.7,13610339.13,0.0344,5
+49,Genius Electronic Optical Company Limited,Imaging,114,1235589088.39,10778301.41,0.0088,6
+178,Western Digital Corporation,Semiconductors,136,1106728104.11,10172130.41,0.0093,7
+76,Knowles Corporation,Audio,62,287626237.61,7353583.03,0.0262,8
+134,Shenzhen Desay Battery Technology Company Limited,Energy Storage,41,162877489.15,5462737.3,0.0347,9
+2,AAC Acoustic Technologies Holdings Incorporated,Audio,38,176344566.96,4892118.55,0.0285,10
+32,Compal Electronics Incorporated,Mechanical,33,212054056.2,4742011.48,0.0229,11
+33,Compeq Manufacturing Company Limited,Interconnect,41,147475049.14,4230816.93,0.0295,12
+42,Diodes Incorporated,Semiconductors,23,103393739.96,3995301.67,0.0402,13
+98,Nan Ya PCB Corporation,Interconnect,49,162003017.53,3118990.16,0.0196,14
+142,SK hynix Incorporated,Semiconductors,33,274042846.44,2726944.78,0.0101,15
+169,Tripod Technology Corporation,Interconnect,17,58349569.17,2169899.36,0.0386,16
+53,Golden Arrow Printing Company Limited,Packaging,42,48656246.78,1996754.59,0.0428,17
+151,"Sunny Optical Technology Co., Ltd.",Imaging,35,149857874.29,1861543.12,0.0126,18
+22,BYD Company Limited,Mechanical,15,93905440.79,1761816.7,0.0191,19
+82,LG Display Company Limited,Displays,37,147344279.77,1730118.18,0.0119,20
+66,Japan Aviation Electronics Industry Limited,Interconnect,28,66040540.83,1647295.22,0.0256,21
+95,Molex Incorporated,Interconnect,13,32198853.08,1205985.57,0.0389,22
+57,Hirose Electric Company Limited,Interconnect,17,42077643.23,952016.11,0.0231,23
+55,"Henkel AG & Company, KGaA",Materials,16,18339215.63,880626.26,0.0504,24
+102,Nitto Denko Corporation,Materials,21,22051130.98,600129.8,0.028,25
+1,3M,Materials,44,47377170.74,505942.55,0.0108,26
+36,Cowell E Holdings Incorporated,Imaging,29,433881550.5,386600.66,0.0009,27
+93,Micron Technology Incorporated,Semiconductors,46,331457220.88,385523.2,0.0012,28
+7,Alps Alpine Company Limited,Electromechanical,34,62282783.55,241426.06,0.0039,29
+163,TDK Corporation,Electromechanical,78,156380439.12,204245.7,0.0013,30
+41,Dexerials Corporation,Materials,18,17367229.58,154961.16,0.009,31
+35,Cosmosupplylab Limited,Packaging,5,5697063.09,-45823.0,-0.008,32
+38,CymMetrik Enterprise Company Limited,Packaging,12,12899850.26,-192955.62,-0.0147,33
+54,Hama Naka Shoukin Industry Company Limited,Packaging,22,24859298.69,-204907.68,-0.0082,34
+11,Analog Devices Incorporated,Semiconductors,48,213841623.29,-587096.68,-0.0027,35
+26,Cheng Uei Precision Industry Company Limited (Foxlink),Interconnect,33,77545520.55,-668665.78,-0.0085,36
+81,LG Energy Solution,Energy Storage,65,268507034.95,-1087322.93,-0.004,37
+4,AGC Incorporated,Materials,26,139930113.58,-1306967.22,-0.0093,38
+37,"Crystal-Optech Co., Ltd.",Imaging,34,131098496.18,-1999720.29,-0.015,39
+61,Infineon Technologies AG,Semiconductors,65,541784066.75,-6172427.73,-0.0113,40
+18,BOE Technology Group Company Limited,Displays,90,847563092.87,-17175744.14,-0.0199,41
